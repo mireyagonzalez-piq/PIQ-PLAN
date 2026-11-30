@@ -643,7 +643,7 @@ header::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;back
     </div>
 
     <div class="card-panel" style="display:block">
-      <div class="card-panel-head"><h2 class="subsection-title">📋 Workbook Stripe × AM — final v14 decisions</h2></div>
+      <div class="card-panel-head"><h2 class="subsection-title">📋 Workbook Stripe × AM — where each decision stands (re-verified Nov 27 against live Stripe)</h2></div>
       <div id="revWorkbook"></div>
     </div>
 
@@ -1850,14 +1850,15 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
       ['Cybertech Space','Roberto'],['QC Doc U','Roberto'],['VorTech','Eduardo'],['Pantera Tech','María'],['Vennley R&D','María']
     ],
     workbook:[
-      {id:'cancels',client:'4 → cancellation',meta:'Talent Formula · Perlinger · Veritone · BioRender',amt:'—',dec:'Confirm cancels in workbook',when:'Fri Oct 9'},
-      {id:'aduvo',client:'Aduvo',meta:'stays with María',amt:'—',dec:'Confirm assignment',when:'Fri Oct 9'},
-      {id:'loose',client:'10 loose subs (tab 2)',meta:'Interstrata · Hallett · Nomic · Social-Ability · Jacob · Alva · TLN · VenueReport · Tanury · Theraivax · Lakewhillans',amt:'—',dec:'Assign to an AM or cancel each',when:'Fri Oct 9'},
-      {id:'legacy',client:'Legacy 46 subs',meta:'',amt:'$2,822/mo',dec:'Auto-pilot or mass cancel',when:'Fri Oct 9'},
-      {id:'kathleen',client:'Kathleen — 11 accounts in 90d cancellation',meta:'"Keep both" reply drafted, unsent',amt:'—',dec:'Send reply to Kathleen',when:'DUE Fri — today'},
-      {id:'kprime',client:'K(Prime)',meta:'cus_TKLUISIkn295lQ · last invoice Sep 13',amt:'$350/mo',dec:'Send cancel request to finance — reminder set',when:'Fri Oct 9'},
-      {id:'tf',client:'Talent Formula — CANCELLED ✓',meta:'Was $1,850 AUD/mo as Quantaco · 25 invoices / $46,250 AUD post-promise',amt:'DONE',dec:'Now = recovery: credit-in-lieu ~$42K. Matthew proposal this weekend → follow up Fri',when:'Done'},
-      {id:'vendguys2',client:'Vend Guys (Charlie decision)',meta:'Follow up with Roberto Fri — reminder set',amt:'TBD',dec:'Valid charge vs unauthorized',when:'Fri Oct 9'}
+      {id:'tf',client:'Talent Formula — DONE ✓',meta:'Was $1,850 AUD/mo (Quantaco). Sub CANCELLED Oct 8 — no more charges',amt:'DONE',dec:'Only the recovery is open: credit-in-lieu ~$42K AUD, Matthew proposal pending your follow-up',when:'Closed Oct 8'},
+      {id:'kprime',client:'Kprime — STILL BILLING ⚠',meta:'cus_TKLUISIkn295lQ · $350/mo · mutual close agreed months ago',amt:'$350/mo',dec:'Cancel request never executed. Next CHARGE Dec 13 — cancel in Stripe this week',when:'Charge Dec 13'},
+      {id:'perlinger',client:'Joe Perlinger (People Corp) — STILL ACTIVE ⚠',meta:'accountspayable@peoplecorporation.com · past due since Oct',amt:'$2,500 CAD',dec:'2 open invoices ($2,500) + next charge Dec 11. Should have been cancelled Aug — cancel or collect, decide now',when:'Charge Dec 11'},
+      {id:'vendguys2',client:'Vend Guys (Charlie) — decision still open',meta:'charlie@vendguys.com · past due',amt:'$3,750',dec:'3 open invoices. Valid charge vs unauthorized — Roberto to confirm, then collect or cancel before Dec 1',when:'Charge Dec 1'},
+      {id:'kathleen',client:'Kathleen — 11 accounts / 90-day cancel list — DONE ✓',meta:'puroxklean · gogreenwastewater · jlhconsulting · sba-dnc · graphprojects · SMG · vendguys · arkhsolutions · medimind · sanneconsultancy · virtualmasst',amt:'—',dec:'List was executed Oct 4–9. Remaining open items from that list are now tracked in Overdue (Go Green, MediMind, Vend Guys)',when:'Closed Oct'},
+      {id:'cancels2',client:'Veritone / BioRender cancels — NOT VERIFIED',meta:'Neither matched a Stripe customer in the live pulls',amt:'—',dec:'Ask the AMs to confirm whether these are actual customers before we chase them',when:'Needs AM check'},
+      {id:'aduvo',client:'Aduvo — stays with María',meta:'josh@aduvo.com · $100/mo',amt:'—',dec:'Assignment only — no billing issue',when:'Confirm w/ María'},
+      {id:'loose',client:'10 loose subs (crossref tab 2) — still unassigned',meta:'Interstrata · Hallett · Nomic · Social-Ability · Jacob · Alva · TLN · VenueReport · Tanury · Theraivax · Lakewhillans',amt:'—',dec:'Assign to an AM or cancel each — nothing has moved since Oct 8',when:'Open'},
+      {id:'legacy',client:'Legacy 46 subs — still on autopilot',meta:'Wishpond-era, ≤$99 each',amt:'$2,822/mo',dec:'Mass-cancel decision still pending — this billing keeps running with no service owner',when:'Open'}
     ],
     notpaying:[
       ['Go Green Wastewater','María','May','Erling agreed to pay 3rd month — e-transfer via Gumáez. In Failed payments too.'],
@@ -1886,7 +1887,7 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     const conf=REV_DATA.conflicts.map(c=>'<tr><td style="font-size:13px;padding:7px 10px"><b>'+c[0]+'</b></td><td style="font-size:12px;color:var(--muted)">'+c[1]+'</td><td style="font-size:12px;color:var(--muted)">Billing while Offboarding/Paused/Retention — valid charge or TF-style defect?</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="c-'+c[0].replace(/[^a-z]/gi,'')+'"></td></tr>').join('');
     document.getElementById('revConflicts').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">Owner</th><th style="text-align:left;padding:6px 10px">Question for the AM</th><th></th></tr>'+conf+'</table>';
     const wb=REV_DATA.workbook.map(r=>'<tr data-rev="'+r.id+'"><td style="font-size:13px"><b>'+r.client+'</b>'+(r.meta?'<div style="font-size:11px;color:var(--muted)">'+r.meta+'</div>':'')+'</td><td style="font-weight:700;white-space:nowrap;color:var(--amber)">'+r.amt+'</td><td style="font-size:12px">'+r.dec+'</td><td style="font-size:11px;color:var(--muted);white-space:nowrap">'+r.when+'</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="'+r.id+'"></td></tr>').join('');
-    document.getElementById('revWorkbook').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Item</th><th>Amount</th><th style="text-align:left;padding:6px 10px">Decision</th><th>When</th><th>Done</th></tr>'+wb+'</table>';
+    document.getElementById('revWorkbook').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Item</th><th>Amount</th><th style="text-align:left;padding:6px 10px">Where it stands / next move</th><th>Status</th><th>Done</th></tr>'+wb+'</table>';
     const np=REV_DATA.notpaying.map(c=>'<tr><td style="font-size:13px;padding:7px 10px"><b>'+c[0]+'</b></td><td style="font-size:12px;color:var(--muted)">'+c[1]+'</td><td style="font-size:12px;color:var(--fire);font-weight:700">'+c[2]+'</td><td style="font-size:12px;color:var(--muted)">'+c[3]+'</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="np-'+c[0].replace(/[^a-z]/gi,'')+'"></td></tr>').join('');
     document.getElementById('revNotPaying').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">Owner</th><th>Since</th><th style="text-align:left;padding:6px 10px">Note</th><th></th></tr>'+np+'</table>';
     let drStatus={}, amAssign={};
