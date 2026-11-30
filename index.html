@@ -1917,8 +1917,8 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     let drStatus={}, amAssign={};
     try{drStatus=JSON.parse(localStorage.getItem('piq_revstatus')||'{}');}catch(e){}
     try{amAssign=JSON.parse(localStorage.getItem('piq_amassign')||'{}');}catch(e){}
-    const AMORDER=['Estefania','Roberto','Eduardo','María','Tania','Mireya',''];
-    const AMOPTS=['','Estefania','Roberto','Eduardo','María','Tania','Mireya'];
+    const AMORDER=['Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service',''];
+    const AMOPTS=['','Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service'];
     const SIGCLS={'Paid':'teal','Overdue':'fire','Payment delayed':'amber','In retention':'violet','Voided':'slate'};
     const STOPT=['','Paid','Will pay','Cancelled','We delayed payment','Will cancel','Financial constraints','For collection'];
     function effAm(r){
@@ -1935,7 +1935,7 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
       const rs=amap[a];
       const sb=rs.reduce((s,r)=>s+r[3],0), sm=rs.reduce((s,r)=>s+r[4],0);
       const paid=rs.filter(r=>r[6]==='Paid').length;
-      drh+='<tr style="background:var(--brand-dim);font-weight:700"><td colspan="2" style="padding:7px 10px;font-size:13px">'+(a?a+' — '+rs.length+' clients ('+paid+' paying)':'⚠ WITHOUT AM — '+rs.length+' clients (assign below)')+'</td><td></td><td style="text-align:right;padding:7px 10px;color:var(--fire)">$'+sb.toLocaleString()+'</td><td style="text-align:right;padding:7px 10px;color:var(--teal)">$'+sm.toLocaleString()+'</td><td colspan="3"></td></tr>';
+      drh+='<tr style="background:var(--brand-dim);font-weight:700"><td colspan="2" style="padding:7px 10px;font-size:13px">'+(a===''?'⚠ WITHOUT AM — '+rs.length+' clients (assign below)':a==='No AM'?'No AM — '+rs.length+' clients':a==='Self-service'?'Self-service — '+rs.length+' clients ('+paid+' paying)':a+' — '+rs.length+' clients ('+paid+' paying)')+'</td><td></td><td style="text-align:right;padding:7px 10px;color:var(--fire)">$'+sb.toLocaleString()+'</td><td style="text-align:right;padding:7px 10px;color:var(--teal)">$'+sm.toLocaleString()+'</td><td colspan="3"></td></tr>';
       rs.sort((x,y)=>(y[3]-x[3])||(y[4]-x[4])).forEach(r=>{
         const slug='od-'+r[7].replace(/[^a-z0-9]/gi,'').slice(0,16);
         const curAm=effAm(r);
@@ -1962,7 +1962,10 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
         const val=sel.value, em=sel.dataset.email;
         try{const s=JSON.parse(localStorage.getItem('piq_amassign')||'{}');s[sel.dataset.amassign]=val;localStorage.setItem('piq_amassign',JSON.stringify(s));}catch(e){}
         state.revAm=state.revAm||{}; state.revAm[em]=val; persist();
+        const y=window.scrollY;
         renderRevenue();
+        window.scrollTo(0,y);
+        const tg=document.getElementById('savetag'); if(tg){tg.textContent='moved to '+(val||'no AM'); setTimeout(()=>{tg.textContent='';},2500);}
         if(typeof syncToSheet==='function') syncToSheet();
       });
     });
