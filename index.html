@@ -628,30 +628,20 @@ header::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;back
 
     <div class="card-panel" style="display:block">
       <div class="card-panel-head"><h2 class="subsection-title">💸 Revenue — all clients: paying + unpaid · 127 paying · 55 overdue · $111.3K owed · $125.1K MRR</h2></div>
-      <div style="padding:0 14px 6px"><label style="font-size:11px;color:var(--muted);cursor:pointer"><input type="checkbox" id="glitchChk" onchange="setGlitch(this.checked)" style="vertical-align:-2px;margin-right:4px">show self-service / glitch (16)</label></div><div id="revDecRisk"></div>
+      <div style="padding:0 14px 6px"><label style="font-size:11px;color:var(--muted);cursor:pointer"><input type="checkbox" id="glitchChk" onchange="setGlitch(this.checked)" style="vertical-align:-2px;margin-right:4px">show self-service / glitch (16)</label> <label style="font-size:11px;color:var(--muted);cursor:pointer;margin-left:16px"><input type="checkbox" id="hiddenChk" onchange="setHidden(this.checked)" style="vertical-align:-2px;margin-right:4px">show removed</label></div><div id="revDecRisk"></div>
       <div class="head-sub" style="font-size:11px;margin-top:8px;padding:0 14px 12px;color:var(--faint)">Click any client name to open its Stripe customer (live). <b>?</b> = AM unconfirmed (heuristic match, not from a verified sheet or SOW). Changing the AM moves the row to that section and syncs to the sheet. Live Stripe pull Nov 30 — ALL clients with open invoices, plus December billing (retention + payment-delayed). AM column is editable — assign the empty ones yourself. Signal: Overdue = failed payment · Payment delayed = we moved it, still billing · In retention = already in retention tab (will churn unless saved) · Voided = last invoice voided. Status dropdown is yours: will pay / cancelled / delayed / will cancel / financial constraints / for collection. <br>⚠ The 15 × $1,188 annual signups (fluentlypro / fluent.com / aju / jeraed / kapent + gmail aliases) are one operator signing up repeatedly — all failed first charge; recommend cancel + block, not assigning an AM. AMs confirmed Nov 30 in #fantastic-team: Randall/Labot → Tania · Robert Bess/Day One → Eduardo · Tive Tech → Estefanía.</div>
     </div>
 
-    <div class="card-panel" style="display:block">
-      <div class="card-panel-head"><h2 class="subsection-title">🚨 Collect / resolve now</h2></div>
-      <div id="revNowTable"></div>
-    </div>
+
+
+
 
     <div class="card-panel" style="display:block">
-      <div class="card-panel-head"><h2 class="subsection-title">⚠️ 13 status conflicts — billing while not active (Pure Manufacturing included)</h2></div>
-      <div id="revConflicts"></div>
-    </div>
-
-    <div class="card-panel" style="display:block">
-      <div class="card-panel-head"><h2 class="subsection-title">📋 Workbook Stripe × AM — where each decision stands (re-verified Nov 27 against live Stripe)</h2></div>
+      <div class="card-panel-head"><h2 class="subsection-title">📋 Open decisions not in the table above</h2></div>
       <div id="revWorkbook"></div>
     </div>
 
-    <div class="card-panel" style="display:block">
-      <div class="card-panel-head"><h2 class="subsection-title">💸 Active but not paying — 45+ days (deduped vs Failed payments)</h2></div>
-      <div id="revNotPaying"></div>
-      <div class="head-sub" style="font-size:11px;margin-top:8px;padding:0 14px 12px;color:var(--faint)">Go Green, MediMind, JLH, Vend Guys live in <b>Failed payments</b> already — not repeated here. Full list of 12 is in the crossref.</div>
-    </div>
+
   </section>
 
   
@@ -1850,15 +1840,9 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
       ['Cybertech Space','Roberto'],['QC Doc U','Roberto'],['VorTech','Eduardo'],['Pantera Tech','María'],['Vennley R&D','María']
     ],
     workbook:[
-      {id:'tf',client:'Talent Formula — DONE ✓',meta:'Was $1,850 AUD/mo (Quantaco). Sub CANCELLED Oct 8 — no more charges',amt:'DONE',dec:'Only the recovery is open: credit-in-lieu ~$42K AUD, Matthew proposal pending your follow-up',when:'Closed Oct 8'},
-      {id:'kprime',client:'Kprime — STILL BILLING ⚠',meta:'cus_TKLUISIkn295lQ · $350/mo · mutual close agreed months ago',amt:'$350/mo',dec:'Cancel request never executed. Next CHARGE Dec 13 — cancel in Stripe this week',when:'Charge Dec 13'},
-      {id:'perlinger',client:'Joe Perlinger (People Corp) — STILL ACTIVE ⚠',meta:'accountspayable@peoplecorporation.com · past due since Oct',amt:'$2,500 CAD',dec:'2 open invoices ($2,500) + next charge Dec 11. Should have been cancelled Aug — cancel or collect, decide now',when:'Charge Dec 11'},
-      {id:'vendguys2',client:'Vend Guys (Charlie) — decision still open',meta:'charlie@vendguys.com · past due',amt:'$3,750',dec:'3 open invoices. Valid charge vs unauthorized — Roberto to confirm, then collect or cancel before Dec 1',when:'Charge Dec 1'},
-      {id:'kathleen',client:'Kathleen — 11 accounts / 90-day cancel list — DONE ✓',meta:'puroxklean · gogreenwastewater · jlhconsulting · sba-dnc · graphprojects · SMG · vendguys · arkhsolutions · medimind · sanneconsultancy · virtualmasst',amt:'—',dec:'List was executed Oct 4–9. Remaining open items from that list are now tracked in Overdue (Go Green, MediMind, Vend Guys)',when:'Closed Oct'},
-      {id:'cancels2',client:'Veritone / BioRender cancels — NOT VERIFIED',meta:'Neither matched a Stripe customer in the live pulls',amt:'—',dec:'Ask the AMs to confirm whether these are actual customers before we chase them',when:'Needs AM check'},
-      {id:'aduvo',client:'Aduvo — stays with María',meta:'josh@aduvo.com · $100/mo',amt:'—',dec:'Assignment only — no billing issue',when:'Confirm w/ María'},
+      {id:'kprime',client:'Kprime — STILL BILLING ⚠',meta:'cus_TKLUISIkn295lQ · $350/mo · mutual close agreed months ago',amt:'$350/mo',dec:'Cancel request never executed. Next charge Dec 13 — cancel in Stripe this week',when:'Charge Dec 13'},
       {id:'loose',client:'10 loose subs (crossref tab 2) — still unassigned',meta:'Interstrata · Hallett · Nomic · Social-Ability · Jacob · Alva · TLN · VenueReport · Tanury · Theraivax · Lakewhillans',amt:'—',dec:'Assign to an AM or cancel each — nothing has moved since Oct 8',when:'Open'},
-      {id:'legacy',client:'Legacy 46 subs — still on autopilot',meta:'Wishpond-era, ≤$99 each',amt:'$2,822/mo',dec:'Mass-cancel decision still pending — this billing keeps running with no service owner',when:'Open'}
+      {id:'legacy',client:'Legacy 46 subs — still on autopilot',meta:'Wishpond-era, ≤$99 each',amt:'$2,822/mo',dec:'Mass-cancel decision still pending — billing keeps running with no service owner',when:'Open'}
     ],
     notpaying:[
       ['Go Green Wastewater','María','May','Erling agreed to pay 3rd month — e-transfer via Gumáez. In Failed payments too.'],
@@ -1889,10 +1873,11 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     if(typeof syncToSheet==='function') syncToSheet();
   }
 
-  let showGlitch=false;
+  let showGlitch=false, showHidden=false;
   window.LIVE=null;
   fetch('revenue-live.json?t='+Date.now()).then(r=>r.json()).then(j=>{window.LIVE=j;renderRevenue();}).catch(()=>{});
   function setGlitch(v){showGlitch=v;renderRevenue();}
+  function setHidden(v){showHidden=v;renderRevenue();}
   function renderRevenue(){
     let drStatus={}, amAssign={};
     try{drStatus=JSON.parse(localStorage.getItem('piq_revstatus')||'{}');}catch(e){}
@@ -1918,20 +1903,8 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
       '<div class="proj-stat"><div class="proj-stat-num" style="color:var(--amber)">'+novNo+'</div><div class="proj-stat-label">Did not pay November</div></div>'+
       '<div class="proj-stat"><div class="proj-stat-num">'+noAm+'</div><div class="proj-stat-label">No AM — assign below</div></div>';
     const pill=(t,c)=>'<span class="pill" style="background:var(--'+c+'-dim);color:var(--'+c+');font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;white-space:nowrap">'+t+'</span>';
-    const row=(r,i)=>'<tr data-rev="'+r.id+'"><td style="font-size:13px"><b>'+r.client+'</b>'+(r.meta?'<div style="font-size:11px;color:var(--muted)">'+r.meta+'</div>':'')+'</td>'+
-      '<td style="font-weight:700;color:var(--'+r.cls+');white-space:nowrap">'+r.amt+'</td>'+
-      '<td style="font-size:12px;color:var(--muted)">'+r.what+'</td>'+
-      '<td style="font-size:12px">'+r.next+'</td>'+
-      '<td style="font-size:11px;color:var(--muted);white-space:nowrap">'+r.who+'</td>'+
-      '<td>'+pill(r.pill,r.pcls)+'</td>'+
-      '<td><input type="checkbox" class="revchk" data-revchk="'+r.id+'"></td></tr>';
-    document.getElementById('revNowTable').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Item</th><th>Amount</th><th style="text-align:left;padding:6px 10px">What\'s wrong</th><th style="text-align:left;padding:6px 10px">Next move</th><th>Owner</th><th>Status</th><th>Done</th></tr>'+REV_DATA.now.map(row).join('')+'</table>';
-    const conf=REV_DATA.conflicts.map(c=>'<tr><td style="font-size:13px;padding:7px 10px"><b>'+c[0]+'</b></td><td style="font-size:12px;color:var(--muted)">'+c[1]+'</td><td style="font-size:12px;color:var(--muted)">Billing while Offboarding/Paused/Retention — valid charge or TF-style defect?</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="c-'+c[0].replace(/[^a-z]/gi,'')+'"></td></tr>').join('');
-    document.getElementById('revConflicts').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">Owner</th><th style="text-align:left;padding:6px 10px">Question for the AM</th><th></th></tr>'+conf+'</table>';
     const wb=REV_DATA.workbook.map(r=>'<tr data-rev="'+r.id+'"><td style="font-size:13px"><b>'+r.client+'</b>'+(r.meta?'<div style="font-size:11px;color:var(--muted)">'+r.meta+'</div>':'')+'</td><td style="font-weight:700;white-space:nowrap;color:var(--amber)">'+r.amt+'</td><td style="font-size:12px">'+r.dec+'</td><td style="font-size:11px;color:var(--muted);white-space:nowrap">'+r.when+'</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="'+r.id+'"></td></tr>').join('');
     document.getElementById('revWorkbook').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Item</th><th>Amount</th><th style="text-align:left;padding:6px 10px">Where it stands / next move</th><th>Status</th><th>Done</th></tr>'+wb+'</table>';
-    const np=REV_DATA.notpaying.map(c=>'<tr><td style="font-size:13px;padding:7px 10px"><b>'+c[0]+'</b></td><td style="font-size:12px;color:var(--muted)">'+c[1]+'</td><td style="font-size:12px;color:var(--fire);font-weight:700">'+c[2]+'</td><td style="font-size:12px;color:var(--muted)">'+c[3]+'</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="np-'+c[0].replace(/[^a-z]/gi,'')+'"></td></tr>').join('');
-    document.getElementById('revNotPaying').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">Owner</th><th>Since</th><th style="text-align:left;padding:6px 10px">Note</th><th></th></tr>'+np+'</table>';
     const AMORDER=['Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service',''];
     const AMOPTS=['','Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service'];
     const SIGCLS={'Paid':'teal','Overdue':'fire','Payment delayed':'amber','In retention':'violet','Voided':'slate','No AM':'slate','Self-service':'slate'};
@@ -1942,7 +1915,8 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     let drh='';
     if(SRC){
       const amap={};
-      SRC.forEach(r=>{ if(!showGlitch&&r.tag==='glitch')return; const k=effAmLive(r);(amap[k]=amap[k]||[]).push(r);});
+      const hidden=state.revHidden||{};
+      SRC.forEach(r=>{ if(!showGlitch&&r.tag==='glitch')return; if(!showHidden&&hidden[r.email.toLowerCase()])return; const k=effAmLive(r);(amap[k]=amap[k]||[]).push(r);});
       AMORDER.filter(a=>amap[a]&&amap[a].length).forEach(a=>{
         const rs=amap[a];
         const sb=rs.reduce((s,r)=>s+r.owed,0), sn=rs.reduce((s,r)=>s+r.next_amt,0);
@@ -1954,7 +1928,7 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
           const amSel='<select data-amassign="'+slug+'" data-email="'+r.email.toLowerCase()+'" style="font-size:11px;padding:3px 4px;border:1px solid var(--line);border-radius:6px;background:#fff;color:'+(curAm?'var(--text)':'var(--fire)')+'">'+AMOPTS.map(o=>'<option value="'+o+'"'+(o===curAm?' selected':'')+'>'+(o||'— assign —')+'</option>').join('')+'</select>'+(r.conf==='?'?' <span title="AM unconfirmed" style="color:var(--amber);font-weight:700;font-size:11px">?</span>':'');
           const cur=(drStatus[slug]!==undefined?drStatus[slug]:(r.open_inv?'':'Paid'));
           const sel='<select data-drstatus="'+slug+'" data-client="'+r.client.replace(/"/g,'')+'" data-am="'+(curAm||'')+'" data-mrr="'+r.next_amt+'" style="font-size:11px;padding:3px 4px;border:1px solid var(--line);border-radius:6px;background:#fff;color:'+(cur?'var(--text)':'var(--muted)')+'">'+STOPT.map(o=>'<option value="'+o+'"'+(o===cur?' selected':'')+'>'+(o||'— choose —')+'</option>').join('')+'</select>';
-          const novPaid=!r.unpaid_months.includes('2026-11');
+          const novPaid=(r.nov_paid!==undefined?r.nov_paid:!r.unpaid_months.includes('2026-11'));
           const nov=novPaid?'<span style="color:var(--teal);font-weight:700">✓ paid</span>':'<span style="color:var(--fire);font-weight:700">✗ NO</span>';
           const gaps=r.unpaid_months.length?r.unpaid_months.map(m=>MON[m]||m.slice(5)).join(' · '):'—';
           let sig='Paid';
@@ -1972,17 +1946,25 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
             '<td style="font-size:11px;color:'+(r.unpaid_months.length?'var(--fire)':'var(--muted)')+'">'+gaps+'</td>'+
             '<td style="text-align:right;font-size:12px;font-weight:700;color:'+(r.owed>0?'var(--fire)':'var(--muted)')+'">'+(r.owed>0?(r.open_inv+' · $'+r.owed.toLocaleString()):'—')+'</td>'+
             '<td style="text-align:right;font-size:12px;color:var(--muted);white-space:nowrap">'+(r.next_date?(r.next_date+'<div style="font-size:10px;font-weight:700;color:var(--teal)">$'+r.next_amt.toLocaleString()+'</div>'):'—')+'</td>'+
-            '<td style="text-align:center">'+tag+'</td><td>'+sel+'</td></tr>';
+            '<td style="text-align:center">'+tag+'</td><td>'+sel+'</td><td style="text-align:center"><button data-hide="'+r.email.toLowerCase()+'" title="Remove from view" style="border:none;background:none;color:var(--faint);cursor:pointer;font-size:13px">✕</button></td></tr>';
         });
       });
     }
-    document.getElementById('revDecRisk').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">AM</th><th style="text-align:left;padding:6px 10px">Last payment</th><th>Nov</th><th style="text-align:left;padding:6px 10px">Months unpaid</th><th style="text-align:right;padding:6px 10px">Owed</th><th style="text-align:right;padding:6px 10px">Next charge</th><th>Signal</th><th style="text-align:left;padding:6px 10px">Status</th></tr>'+drh+'</table>';
+    document.getElementById('revDecRisk').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Client</th><th style="text-align:left;padding:6px 10px">AM</th><th style="text-align:left;padding:6px 10px">Last payment</th><th>Nov</th><th style="text-align:left;padding:6px 10px">Months unpaid</th><th style="text-align:right;padding:6px 10px">Owed</th><th style="text-align:right;padding:6px 10px">Next charge</th><th>Signal</th><th style="text-align:left;padding:6px 10px">Status</th><th></th></tr>'+drh+'</table>';
     document.querySelectorAll('select[data-drstatus]').forEach(sel=>{
       sel.addEventListener('change',()=>{
         const val=sel.value;
         try{const s=JSON.parse(localStorage.getItem('piq_revstatus')||'{}');s[sel.dataset.drstatus]=val;localStorage.setItem('piq_revstatus',JSON.stringify(s));}catch(e){}
         sel.style.color=val?'var(--text)':'var(--muted)';
         syncStatusToRetention(sel.dataset.client, val, sel.dataset.am, sel.dataset.mrr);
+      });
+    });
+    document.querySelectorAll('button[data-hide]').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const em=btn.dataset.hide;
+        state.revHidden=state.revHidden||{}; state.revHidden[em]=1; persist();
+        const y=window.scrollY; renderRevenue(); window.scrollTo(0,y);
+        if(typeof syncToSheet==='function') syncToSheet();
       });
     });
     document.querySelectorAll('select[data-amassign]').forEach(sel=>{
