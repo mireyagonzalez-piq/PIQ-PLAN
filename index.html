@@ -666,10 +666,10 @@ header::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;back
   function removePerson(name){const p=getPeople();const i=p.indexOf(name);if(i>-1){p.splice(i,1);persist();}}
   const PSTATUS=['Not started','In progress','Needs approval','Needs update','Ongoing','Monitoring','Maintenance','Blocked','Done'];
   const RISK=['High','Medium','Low'];
-  const RSTATUS=['At risk','Working on it','Will churn','Payment delay','Churned','Saved'];
+  const RSTATUS=['Cancelled','Unpaid','At risk','Working on it','Will churn','Payment delay','Churned','Saved'];
   const SSSTATUS=['Active','At risk','Churned'];
   const FINSTATUS=['Finance will churn','Pending - not cancelled yet','Churned by finance'];
-  const COLOR={'Blocked':'var(--fire)','High':'var(--fire)','Churned':'var(--fire)','Churned by finance':'var(--fire)','Needs approval':'var(--fire)','Will churn':'var(--fire)','Finance will churn':'var(--fire)','In progress':'var(--amber)','Medium':'var(--amber)','Working on it':'var(--amber)','Needs update':'var(--amber)','At risk':'var(--amber)','Done':'var(--teal)','Low':'var(--teal)','Saved':'var(--teal)','Active':'var(--teal)','Ongoing':'var(--violet)','Monitoring':'var(--violet)','Maintenance':'var(--slate)','Not started':'var(--slate)','PAID':'var(--teal)','WIRE TRANSFER-PAID':'var(--teal)','UNPAID':'var(--fire)','BLOCKED':'var(--fire)','INVOICE SENT':'var(--amber)','WILL PAY - INVOICE SENT':'var(--amber)','Pending - not cancelled yet':'var(--amber)'};
+  const COLOR={'Blocked':'var(--fire)','High':'var(--fire)','Churned':'var(--fire)','Cancelled':'var(--fire)','Unpaid':'var(--amber)','Churned by finance':'var(--fire)','Needs approval':'var(--fire)','Will churn':'var(--fire)','Finance will churn':'var(--fire)','In progress':'var(--amber)','Medium':'var(--amber)','Working on it':'var(--amber)','Needs update':'var(--amber)','At risk':'var(--amber)','Done':'var(--teal)','Low':'var(--teal)','Saved':'var(--teal)','Active':'var(--teal)','Ongoing':'var(--violet)','Monitoring':'var(--violet)','Maintenance':'var(--slate)','Not started':'var(--slate)','PAID':'var(--teal)','WIRE TRANSFER-PAID':'var(--teal)','UNPAID':'var(--fire)','BLOCKED':'var(--fire)','INVOICE SENT':'var(--amber)','WILL PAY - INVOICE SENT':'var(--amber)','Pending - not cancelled yet':'var(--amber)'};
   const SECRET='piq2026'; // must match Backend.gs getSecret()
   let idc=0; const uid=()=>'x'+(++idc)+Date.now().toString(36);
   const expanded=new Set();
@@ -1374,7 +1374,7 @@ header::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;back
     const ic=p=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>';
     const chip=(dot,html)=>`<div class="ret-total-item">${dot?`<span class="cdot" style="background:${dot}"></span>`:''}${html}</div>`;
     const r=state.retention;
-    const ch=r.filter(x=>x.status==='Churned'),wc=r.filter(x=>x.status==='Will churn'),ar=r.filter(x=>x.status==='At risk'),wo=r.filter(x=>x.status==='Working on it'),pd=r.filter(x=>x.status==='Payment delay');
+    const ch=r.filter(x=>['Churned','Cancelled','Unpaid'].includes(x.status)),wc=r.filter(x=>x.status==='Will churn'),ar=r.filter(x=>x.status==='At risk'),wo=r.filter(x=>x.status==='Working on it'),pd=r.filter(x=>x.status==='Payment delay');
     const ss=state.selfservice||[], fin=state.finance||[];
     const lre=r.filter(x=>x.lre);
     const finChurned=fin.filter(x=>x.status==='Churned by finance');
