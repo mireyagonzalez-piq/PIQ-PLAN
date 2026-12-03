@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01T21:10:21Z",
+ "generated": "2026-12-03T21:13:00Z",
  "rows": [
   {
    "interval": "year",
-   "days_since_paid": 69,
+   "days_since_paid": 71,
    "nov_paid": false,
    "client": "nate@anchorwork.com",
    "email": "nate@anchorwork.com",
@@ -21,11 +21,11 @@
    "next_amt": 348,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:21Z"
+   "synced": "2026-12-03T21:10:02Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 103,
+   "days_since_paid": 105,
    "nov_paid": false,
    "client": "Awarded RFP",
    "email": "it@awardedrfp.com",
@@ -48,11 +48,11 @@
    "next_amt": 1800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:22Z"
+   "synced": "2026-12-03T21:10:03Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 173,
+   "days_since_paid": 175,
    "nov_paid": false,
    "client": "Ark Hospitality Solutions",
    "email": "mike@arkhsolutions.com",
@@ -70,11 +70,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:22Z"
+   "synced": "2026-12-03T21:10:04Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 176,
+   "days_since_paid": 178,
    "nov_paid": false,
    "client": "MediMind",
    "email": "info@medimindsolutions.com",
@@ -97,11 +97,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:23Z"
+   "synced": "2026-12-03T21:10:05Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 125,
+   "days_since_paid": 127,
    "nov_paid": false,
    "client": "Bishwa Giri",
    "email": "contact.orderq@gmail.com",
@@ -124,11 +124,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:24Z"
+   "synced": "2026-12-03T21:10:06Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 124,
+   "days_since_paid": 126,
    "nov_paid": false,
    "client": "Robert Bess (Day One Solutions)",
    "email": "rbess@dayonesolutions.io",
@@ -146,11 +146,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:25Z"
+   "synced": "2026-12-03T21:10:06Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 145,
+   "days_since_paid": 147,
    "nov_paid": false,
    "client": "Ménage Écolo (Jenny)",
    "email": "jennyrehema0@gmail.com",
@@ -173,11 +173,11 @@
    "next_amt": 750,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-01T21:07:26Z"
+   "synced": "2026-12-03T21:10:07Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 76,
+   "days_since_paid": 78,
    "nov_paid": false,
    "client": "SRED Experts",
    "email": "info@sredexperts.ca",
@@ -199,11 +199,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:26Z"
+   "synced": "2026-12-03T21:10:08Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 154,
+   "days_since_paid": 156,
    "nov_paid": false,
    "client": "SBA DNC",
    "email": "hardammansandhu@sba-dnc.com",
@@ -214,18 +214,18 @@
    "last_paid_date": "2026-06-30",
    "last_paid_amt": 1000,
    "unpaid_months": [],
-   "open_inv": 2,
-   "owed": 2000,
+   "open_inv": 1,
+   "owed": 1000,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:27Z"
+   "synced": "2026-12-03T21:10:09Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 86,
+   "days_since_paid": 88,
    "nov_paid": false,
    "client": "Planit Sound",
    "email": "rj@planitsound.com",
@@ -247,11 +247,11 @@
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:28Z"
+   "synced": "2026-12-03T21:10:09Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 198,
+   "days_since_paid": 200,
    "nov_paid": false,
    "client": "John Holder",
    "email": "johnholder@jlhconsulting.tv",
@@ -269,11 +269,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:29Z"
+   "synced": "2026-12-03T21:10:10Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 76,
+   "days_since_paid": 78,
    "nov_paid": false,
    "client": "Vortech",
    "email": "tim@vortechservices.com",
@@ -295,11 +295,11 @@
    "next_amt": 500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:29Z"
+   "synced": "2026-12-03T21:10:11Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 197,
+   "days_since_paid": 199,
    "nov_paid": false,
    "client": "Hardaman Sandhu",
    "email": "hardammansandhu@sba-dnc.com",
@@ -317,11 +317,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:30Z"
+   "synced": "2026-12-03T21:10:12Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 160,
+   "days_since_paid": 162,
    "nov_paid": false,
    "client": "Assumpta Tabaro",
    "email": "welcome@virtualmasst.com",
@@ -339,11 +339,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:31Z"
+   "synced": "2026-12-03T21:10:12Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 35,
+   "days_since_paid": 1,
    "nov_paid": false,
    "client": "Aaron Jaeger",
    "email": "aaron.march2017@gmail.com",
@@ -351,24 +351,23 @@
    "am": "Eduardo",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-10-27",
+   "last_paid_date": "2026-12-02",
    "last_paid_amt": 1000,
    "unpaid_months": [
-    "2026-11",
-    "2026-12"
+    "2026-11"
    ],
-   "open_inv": 1,
-   "owed": 100,
+   "open_inv": 0,
+   "owed": 0,
    "voided_inv": 0,
    "next_date": "2026-12-27",
    "next_amt": 100,
-   "sub_status": "past_due",
+   "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:32Z"
+   "synced": "2026-12-03T21:10:13Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 9,
+   "days_since_paid": 11,
    "nov_paid": true,
    "client": "Jacob Dobrenz",
    "email": "jake@mobilegolfaz.com",
@@ -389,11 +388,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:33Z"
+   "synced": "2026-12-03T21:10:14Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 110,
+   "days_since_paid": 112,
    "nov_paid": false,
    "client": "Brian Sell Services",
    "email": "boblicari@brainsellservices.com",
@@ -416,11 +415,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:34Z"
+   "synced": "2026-12-03T21:10:15Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "James Gottlieb",
    "email": "jimgcs@gmail.com",
@@ -440,11 +439,11 @@
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:34Z"
+   "synced": "2026-12-03T21:10:16Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 21,
+   "days_since_paid": 23,
    "nov_paid": true,
    "client": "RAS AP Consulting",
    "email": "roseasmith@rasapconsulting.com",
@@ -464,11 +463,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:35Z"
+   "synced": "2026-12-03T21:10:17Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 18,
+   "days_since_paid": 20,
    "nov_paid": true,
    "client": "Grey Street Media",
    "email": "taylor@greystreetmedia.ca",
@@ -488,11 +487,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:07:36Z"
+   "synced": "2026-12-03T21:10:18Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "B&S Consulting",
    "email": "fred@fbsfinancialservices.net",
@@ -513,11 +512,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:37Z"
+   "synced": "2026-12-03T21:10:18Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 27,
+   "days_since_paid": 29,
    "nov_paid": true,
    "client": "Robert simoes",
    "email": "robertsimoes5711@outlook.com",
@@ -537,11 +536,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:07:37Z"
+   "synced": "2026-12-03T21:10:19Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 31,
+   "days_since_paid": 33,
    "nov_paid": false,
    "client": "MnM Labs",
    "email": "mashud@mnmlabconsulting.com",
@@ -562,11 +561,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:38Z"
+   "synced": "2026-12-03T21:10:25Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 13,
+   "days_since_paid": 15,
    "nov_paid": true,
    "client": "Thomas Brown Jr",
    "email": "darrell@onsightglobalsolutions.com",
@@ -586,11 +585,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:39Z"
+   "synced": "2026-12-03T21:10:26Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 31,
+   "days_since_paid": 33,
    "nov_paid": false,
    "client": "Farhana Sheikh",
    "email": "farhana.sheikh@fahainc.com",
@@ -611,11 +610,11 @@
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:40Z"
+   "synced": "2026-12-03T21:10:27Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 19,
+   "days_since_paid": 21,
    "nov_paid": true,
    "client": "Britton Fletchall",
    "email": "bfletchall@thebillingdoc.org",
@@ -635,11 +634,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:41Z"
+   "synced": "2026-12-03T21:10:28Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 3,
+   "days_since_paid": 5,
    "nov_paid": true,
    "client": "Summit Pathways",
    "email": "haider.farooqch@gmail.com",
@@ -660,11 +659,11 @@
    "next_amt": 750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:42Z"
+   "synced": "2026-12-03T21:10:28Z"
   },
   {
-   "interval": "month",
-   "days_since_paid": 58,
+   "interval": "none",
+   "days_since_paid": 60,
    "nov_paid": false,
    "client": "Segovia (SagoviaQ)",
    "email": "asifqadar@gmail.com",
@@ -674,22 +673,19 @@
    "tag": "",
    "last_paid_date": "2026-10-04",
    "last_paid_amt": 650,
-   "unpaid_months": [
-    "2026-11",
-    "2026-12"
-   ],
+   "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 1,
-   "next_date": "2026-12-04",
-   "next_amt": 650,
-   "sub_status": "active",
-   "currency": "CAD",
-   "synced": "2026-12-01T21:07:42Z"
+   "next_date": null,
+   "next_amt": 0,
+   "sub_status": "canceled",
+   "currency": "USD",
+   "synced": "2026-12-03T21:10:29Z"
   },
   {
-   "interval": "month",
-   "days_since_paid": 43,
+   "interval": "none",
+   "days_since_paid": 45,
    "nov_paid": false,
    "client": "Educational Innovation 360",
    "email": "contact@educationalinnovation360.com",
@@ -699,22 +695,19 @@
    "tag": "",
    "last_paid_date": "2026-10-19",
    "last_paid_amt": 600,
-   "unpaid_months": [
-    "2026-11",
-    "2026-12"
-   ],
+   "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 1,
-   "next_date": "2026-12-03",
-   "next_amt": 600,
-   "sub_status": "active",
+   "next_date": null,
+   "next_amt": 0,
+   "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:43Z"
+   "synced": "2026-12-03T21:10:30Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 24,
+   "days_since_paid": 26,
    "nov_paid": true,
    "client": "Wright Engage",
    "email": "david@wrightengage.com",
@@ -732,11 +725,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:44Z"
+   "synced": "2026-12-03T21:10:30Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 189,
+   "days_since_paid": 191,
    "nov_paid": false,
    "client": "Botanie Soap",
    "email": "tim@botaniesoap.com",
@@ -754,11 +747,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:45Z"
+   "synced": "2026-12-03T21:10:31Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 322,
+   "days_since_paid": 324,
    "nov_paid": false,
    "client": "David Mendoza",
    "email": "david@sourcewater.com",
@@ -776,11 +769,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:46Z"
+   "synced": "2026-12-03T21:10:32Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 344,
+   "days_since_paid": 346,
    "nov_paid": false,
    "client": "Mike Pavlak - Stashstock",
    "email": "mike@stashstock.com",
@@ -798,11 +791,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:47Z"
+   "synced": "2026-12-03T21:10:33Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 22,
+   "days_since_paid": 24,
    "nov_paid": true,
    "client": "Second Nature by Hand",
    "email": "mike@spxbrands.com",
@@ -820,11 +813,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:47Z"
+   "synced": "2026-12-03T21:10:34Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 23,
+   "days_since_paid": 25,
    "nov_paid": true,
    "client": "Mike Davlantes",
    "email": "mike@geodav.tech",
@@ -844,11 +837,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:48Z"
+   "synced": "2026-12-03T21:10:35Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 105,
+   "days_since_paid": 107,
    "nov_paid": false,
    "client": "Tim Weaver",
    "email": "tim@indepthdiscovery.com",
@@ -866,11 +859,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:49Z"
+   "synced": "2026-12-03T21:10:36Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 9,
+   "days_since_paid": 11,
    "nov_paid": true,
    "client": "mike@xarisenergysolutions.org",
    "email": "mike@xarisenergysolutions.org",
@@ -888,11 +881,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:50Z"
+   "synced": "2026-12-03T21:10:36Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 244,
+   "days_since_paid": 246,
    "nov_paid": false,
    "client": "johnmangiardi@me.com",
    "email": "johnmangiardi@me.com",
@@ -910,11 +903,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:51Z"
+   "synced": "2026-12-03T21:10:37Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 27,
+   "days_since_paid": 29,
    "nov_paid": true,
    "client": "Todd Emmons",
    "email": "todd@trsny.com",
@@ -934,11 +927,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:52Z"
+   "synced": "2026-12-03T21:10:38Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 18,
+   "days_since_paid": 20,
    "nov_paid": true,
    "client": "JOHN COOK",
    "email": "accounts@wakanine.com",
@@ -958,11 +951,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:53Z"
+   "synced": "2026-12-03T21:10:39Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 360,
+   "days_since_paid": 362,
    "nov_paid": false,
    "client": "Daniel Shorkend",
    "email": "danny@danielshorkend.com",
@@ -980,11 +973,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:07:54Z"
+   "synced": "2026-12-03T21:10:40Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 14,
+   "days_since_paid": 0,
    "nov_paid": true,
    "client": "mike@getpubpass.com",
    "email": "mike@getpubpass.com",
@@ -992,23 +985,21 @@
    "am": "Eduardo",
    "conf": "?",
    "tag": "",
-   "last_paid_date": "2026-11-17",
+   "last_paid_date": "2026-12-03",
    "last_paid_amt": 75,
-   "unpaid_months": [
-    "2026-12"
-   ],
+   "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 0,
-   "next_date": "2026-12-03",
-   "next_amt": 75,
+   "next_date": "2026-12-17",
+   "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:00Z"
+   "synced": "2026-12-03T21:10:41Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 26,
+   "days_since_paid": 28,
    "nov_paid": true,
    "client": "jp@pipekit.io",
    "email": "jp@pipekit.io",
@@ -1028,11 +1019,11 @@
    "next_amt": 75,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:00Z"
+   "synced": "2026-12-03T21:10:42Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 5,
+   "days_since_paid": 7,
    "nov_paid": true,
    "client": "david@davidakrebs.com",
    "email": "david@davidakrebs.com",
@@ -1052,11 +1043,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:01Z"
+   "synced": "2026-12-03T21:10:43Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 288,
+   "days_since_paid": 290,
    "nov_paid": false,
    "client": "jake@superwall.me",
    "email": "jake@superwall.me",
@@ -1074,11 +1065,11 @@
    "next_amt": 708,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:02Z"
+   "synced": "2026-12-03T21:10:43Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 92,
+   "days_since_paid": 94,
    "nov_paid": false,
    "client": "mike@edelberg.com",
    "email": "mike@edelberg.com",
@@ -1096,11 +1087,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:03Z"
+   "synced": "2026-12-03T21:10:44Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 176,
+   "days_since_paid": 178,
    "nov_paid": false,
    "client": "unitedmanda.com",
    "email": "mike@unitedmanda.com",
@@ -1118,11 +1109,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:04Z"
+   "synced": "2026-12-03T21:10:45Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 105,
+   "days_since_paid": 0,
    "nov_paid": false,
    "client": "DLS Freight",
    "email": "mclark@dls-freight.com",
@@ -1130,26 +1121,25 @@
    "am": "Estefania",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-08-18",
+   "last_paid_date": "2026-12-03",
    "last_paid_amt": 1750,
    "unpaid_months": [
     "2026-09",
     "2026-10",
-    "2026-11",
-    "2026-12"
+    "2026-11"
    ],
-   "open_inv": 3,
-   "owed": 5250,
-   "voided_inv": 1,
+   "open_inv": 0,
+   "owed": 0,
+   "voided_inv": 3,
    "next_date": "2026-11-26",
    "next_amt": 1750,
-   "sub_status": "past_due",
+   "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:05Z"
+   "synced": "2026-12-03T21:10:46Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 89,
+   "days_since_paid": 91,
    "nov_paid": false,
    "client": "Washington ATMs",
    "email": "andrewl@washingtonatmsllc.com",
@@ -1171,11 +1161,11 @@
    "next_amt": 1500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:05Z"
+   "synced": "2026-12-03T21:10:47Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 127,
+   "days_since_paid": 129,
    "nov_paid": false,
    "client": "Xin Wang",
    "email": "ashlee.wang@yahoo.com",
@@ -1193,11 +1183,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:06Z"
+   "synced": "2026-12-03T21:10:47Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 34,
+   "days_since_paid": 36,
    "nov_paid": false,
    "client": "Vahhab Mohammadi (Tive Tech)",
    "email": "vahhab.m.ghoutani@tivetech.com",
@@ -1219,11 +1209,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:07Z"
+   "synced": "2026-12-03T21:10:48Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 27,
+   "days_since_paid": 0,
    "nov_paid": true,
    "client": "SIBS Consulting (PTSB)",
    "email": "sean@ptsbconsulting.com",
@@ -1231,24 +1221,23 @@
    "am": "Eduardo",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-11-04",
+   "last_paid_date": "2026-12-03",
    "last_paid_amt": 1000,
    "unpaid_months": [
-    "2026-09",
-    "2026-12"
+    "2026-09"
    ],
-   "open_inv": 1,
-   "owed": 1000,
+   "open_inv": 0,
+   "owed": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:08Z"
+   "synced": "2026-12-03T21:10:49Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 43,
+   "days_since_paid": 0,
    "nov_paid": false,
    "client": "Michael Bourgon",
    "email": "michael_bourgon@hotmail.com",
@@ -1256,24 +1245,23 @@
    "am": "Estefania",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-10-19",
+   "last_paid_date": "2026-12-03",
    "last_paid_amt": 1450,
    "unpaid_months": [
-    "2026-11",
-    "2026-12"
+    "2026-11"
    ],
-   "open_inv": 2,
-   "owed": 200,
+   "open_inv": 1,
+   "owed": 100,
    "voided_inv": 1,
    "next_date": "2026-11-12",
    "next_amt": 100,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:09Z"
+   "synced": "2026-12-03T21:10:50Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 6,
+   "days_since_paid": 8,
    "nov_paid": true,
    "client": "Dominion Newenergy Inc",
    "email": "steve.shoiry@dneresources.com",
@@ -1293,11 +1281,11 @@
    "next_amt": 3000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:10Z"
+   "synced": "2026-12-03T21:10:51Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 23,
+   "days_since_paid": 25,
    "nov_paid": true,
    "client": "Grady D Love Jr",
    "email": "info@wynconsultants.com",
@@ -1317,11 +1305,11 @@
    "next_amt": 2750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:10Z"
+   "synced": "2026-12-03T21:10:52Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 13,
+   "days_since_paid": 15,
    "nov_paid": true,
    "client": "James Corless",
    "email": "accounting@block64.com",
@@ -1341,11 +1329,11 @@
    "next_amt": 1750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:11Z"
+   "synced": "2026-12-03T21:10:52Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 4,
+   "days_since_paid": 6,
    "nov_paid": true,
    "client": "Scan Plus Technologie Detection Inc.",
    "email": "info@scanplustech.ca",
@@ -1365,11 +1353,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:12Z"
+   "synced": "2026-12-03T21:10:53Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 6,
+   "days_since_paid": 8,
    "nov_paid": true,
    "client": "Nancy Eaid",
    "email": "nancy@yellowraincoat.ca",
@@ -1389,11 +1377,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:13Z"
+   "synced": "2026-12-03T21:10:54Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 6,
+   "days_since_paid": 8,
    "nov_paid": true,
    "client": "george michael hao bian",
    "email": "mbian898@yahoo.com",
@@ -1413,11 +1401,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:14Z"
+   "synced": "2026-12-03T21:10:55Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 77,
+   "days_since_paid": 79,
    "nov_paid": false,
    "client": "Mainwall",
    "email": "cneuhauser@mainwallllc.com",
@@ -1439,11 +1427,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:15Z"
+   "synced": "2026-12-03T21:10:56Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 52,
+   "days_since_paid": 54,
    "nov_paid": false,
    "client": "Coast Canmore",
    "email": "c.elliott@coasthotels.com",
@@ -1464,11 +1452,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:16Z"
+   "synced": "2026-12-03T21:10:57Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 5,
+   "days_since_paid": 7,
    "nov_paid": true,
    "client": "Mathieu Aimlon",
    "email": "mathieu@aimloncpa.com",
@@ -1488,11 +1476,11 @@
    "next_amt": 1350,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:16Z"
+   "synced": "2026-12-03T21:10:58Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 19,
+   "days_since_paid": 21,
    "nov_paid": true,
    "client": "GARY",
    "email": "gfitch2014@gmail.com",
@@ -1512,11 +1500,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:17Z"
+   "synced": "2026-12-03T21:10:59Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 20,
+   "days_since_paid": 22,
    "nov_paid": true,
    "client": "Synergy Marine Group",
    "email": "yazad@synergymarine.sg",
@@ -1536,11 +1524,11 @@
    "next_amt": 1200,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:18Z"
+   "synced": "2026-12-03T21:11:00Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 18,
+   "days_since_paid": 20,
    "nov_paid": true,
    "client": "kyle@ctibusinesstravel.com",
    "email": "kyle@ctibusinesstravel.com",
@@ -1560,11 +1548,11 @@
    "next_amt": 1200,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:19Z"
+   "synced": "2026-12-03T21:11:00Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Greg Urbaez",
    "email": "greg@rtflease.com",
@@ -1584,11 +1572,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:20Z"
+   "synced": "2026-12-03T21:11:01Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 7,
+   "days_since_paid": 9,
    "nov_paid": true,
    "client": "MICHAEL  ARNONE",
    "email": "hilowsolutions1036@gmail.com",
@@ -1608,11 +1596,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:21Z"
+   "synced": "2026-12-03T21:11:02Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 5,
+   "days_since_paid": 7,
    "nov_paid": true,
    "client": "Kevin",
    "email": "kevin@brax.io",
@@ -1632,11 +1620,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:22Z"
+   "synced": "2026-12-03T21:11:03Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 178,
+   "days_since_paid": 180,
    "nov_paid": false,
    "client": "greg@polimorphic.com",
    "email": "greg@polimorphic.com",
@@ -1654,11 +1642,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:23Z"
+   "synced": "2026-12-03T21:11:04Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 210,
+   "days_since_paid": 212,
    "nov_paid": false,
    "client": "sean@nusvara.com",
    "email": "sean@nusvara.com",
@@ -1676,11 +1664,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:24Z"
+   "synced": "2026-12-03T21:11:05Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 50,
+   "days_since_paid": 52,
    "nov_paid": false,
    "client": "Quality Designs By Lisa",
    "email": "lisa@lsqualitydesigns.com",
@@ -1698,11 +1686,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:24Z"
+   "synced": "2026-12-03T21:11:06Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 55,
+   "days_since_paid": 57,
    "nov_paid": false,
    "client": "Workforce Consultants",
    "email": "greg@hrbyworkforce.com",
@@ -1720,11 +1708,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:25Z"
+   "synced": "2026-12-03T21:11:06Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 146,
+   "days_since_paid": 148,
    "nov_paid": false,
    "client": "lisa@prizeaustin.com",
    "email": "lisa@prizeaustin.com",
@@ -1742,11 +1730,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:26Z"
+   "synced": "2026-12-03T21:11:07Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 258,
+   "days_since_paid": 260,
    "nov_paid": false,
    "client": "richard@magpiemoney.co.uk",
    "email": "richard@magpiemoney.co.uk",
@@ -1764,11 +1752,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:27Z"
+   "synced": "2026-12-03T21:11:08Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 51,
+   "days_since_paid": 53,
    "nov_paid": false,
    "client": "kevin@bluestoneapps.com",
    "email": "kevin@bluestoneapps.com",
@@ -1786,11 +1774,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:28Z"
+   "synced": "2026-12-03T21:11:09Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 19,
+   "days_since_paid": 21,
    "nov_paid": true,
    "client": "Redwood Pulmonary Medical Associates",
    "email": "mslim@redwoodpulmonary.net",
@@ -1810,11 +1798,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:29Z"
+   "synced": "2026-12-03T21:11:10Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 142,
+   "days_since_paid": 144,
    "nov_paid": false,
    "client": "andrew@alumnifire.com",
    "email": "andrew@alumnifire.com",
@@ -1832,11 +1820,11 @@
    "next_amt": 708,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:29Z"
+   "synced": "2026-12-03T21:11:11Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 114,
+   "days_since_paid": 116,
    "nov_paid": false,
    "client": "kevin@bluestoneapps.com",
    "email": "kevin@bluestoneapps.com",
@@ -1854,11 +1842,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:30Z"
+   "synced": "2026-12-03T21:11:12Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 126,
+   "days_since_paid": 128,
    "nov_paid": false,
    "client": "richard@musthavit.co",
    "email": "richard@musthavit.co",
@@ -1876,11 +1864,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:31Z"
+   "synced": "2026-12-03T21:11:12Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 49,
+   "days_since_paid": 51,
    "nov_paid": false,
    "client": "Go Green Wastewater",
    "email": "erling@gogreenwastewater.com",
@@ -1902,11 +1890,11 @@
    "next_amt": 1450,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:32Z"
+   "synced": "2026-12-03T21:11:13Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 102,
+   "days_since_paid": 104,
    "nov_paid": false,
    "client": "Joanne Starkey",
    "email": "jastarkey79@gmail.com",
@@ -1929,11 +1917,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:33Z"
+   "synced": "2026-12-03T21:11:14Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 185,
+   "days_since_paid": 187,
    "nov_paid": false,
    "client": "Grace Preston",
    "email": "grace@solutionmanagementgroup.com",
@@ -1944,18 +1932,18 @@
    "last_paid_date": "2026-05-30",
    "last_paid_amt": 1250,
    "unpaid_months": [],
-   "open_inv": 2,
-   "owed": 2500,
+   "open_inv": 1,
+   "owed": 1250,
    "voided_inv": 2,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:33Z"
+   "synced": "2026-12-03T21:11:15Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 0,
+   "days_since_paid": 2,
    "nov_paid": false,
    "client": "i2i Direct Marketing",
    "email": "i2i@i2idirectmarketing.com",
@@ -1975,11 +1963,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:34Z"
+   "synced": "2026-12-03T21:11:16Z"
   },
   {
    "interval": "week",
-   "days_since_paid": 133,
+   "days_since_paid": 1,
    "nov_paid": false,
    "client": "Elite Midwifery",
    "email": "info@elitemidwiferyservices.org",
@@ -1987,21 +1975,21 @@
    "am": "María",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-07-21",
+   "last_paid_date": "2026-12-02",
    "last_paid_amt": 800,
    "unpaid_months": [],
    "open_inv": 5,
    "owed": 500,
    "voided_inv": 4,
-   "next_date": "2026-12-02",
+   "next_date": "2026-12-09",
    "next_amt": 100,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:35Z"
+   "synced": "2026-12-03T21:11:17Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 9,
+   "days_since_paid": 11,
    "nov_paid": true,
    "client": "Jeffrey G Edwards",
    "email": "info@phoenixemergencymanagement.com",
@@ -2021,11 +2009,11 @@
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:36Z"
+   "synced": "2026-12-03T21:11:17Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 44,
+   "days_since_paid": 46,
    "nov_paid": false,
    "client": "Sanjin Cabaravdic",
    "email": "sanjin.cabaravdic@gmail.com",
@@ -2046,11 +2034,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:37Z"
+   "synced": "2026-12-03T21:11:18Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 32,
+   "days_since_paid": 34,
    "nov_paid": false,
    "client": "Edwin G Moore",
    "email": "emoore@biophia.com",
@@ -2071,11 +2059,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:38Z"
+   "synced": "2026-12-03T21:11:19Z"
   },
   {
-   "interval": "month",
-   "days_since_paid": 25,
+   "interval": "none",
+   "days_since_paid": 27,
    "nov_paid": true,
    "client": "Kelvin R Peters",
    "email": "k.peters@viaengineers.com",
@@ -2085,21 +2073,19 @@
    "tag": "",
    "last_paid_date": "2026-11-06",
    "last_paid_amt": 1000,
-   "unpaid_months": [
-    "2026-12"
-   ],
+   "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 0,
-   "next_date": "2026-12-06",
-   "next_amt": 1000,
-   "sub_status": "active",
+   "next_date": null,
+   "next_amt": 0,
+   "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:39Z"
+   "synced": "2026-12-03T21:11:20Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 27,
+   "days_since_paid": 29,
    "nov_paid": true,
    "client": "Sacred Travel Paths",
    "email": "sami@sacredtravelpaths.com",
@@ -2119,11 +2105,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:40Z"
+   "synced": "2026-12-03T21:11:21Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 15,
+   "days_since_paid": 17,
    "nov_paid": true,
    "client": "Web Rowdy",
    "email": "sales@webrowdy.com",
@@ -2144,11 +2130,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:40Z"
+   "synced": "2026-12-03T21:11:21Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 8,
+   "days_since_paid": 10,
    "nov_paid": true,
    "client": "Clear Plan",
    "email": "mjaffer@clear-plan.co.uk",
@@ -2168,11 +2154,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:41Z"
+   "synced": "2026-12-03T21:11:22Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 18,
+   "days_since_paid": 20,
    "nov_paid": true,
    "client": "Pete Nichols",
    "email": "pete@sustainableflooring.com",
@@ -2192,11 +2178,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:42Z"
+   "synced": "2026-12-03T21:11:23Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 3,
+   "days_since_paid": 5,
    "nov_paid": true,
    "client": "Let Your True Self Lead",
    "email": "letyourtrueselflead@outlook.com",
@@ -2216,11 +2202,11 @@
    "next_amt": 850,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:43Z"
+   "synced": "2026-12-03T21:11:24Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 2,
+   "days_since_paid": 4,
    "nov_paid": true,
    "client": "Bravo Building",
    "email": "gdl@bravobuildingco.com",
@@ -2240,11 +2226,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:44Z"
+   "synced": "2026-12-03T21:11:25Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 61,
+   "days_since_paid": 63,
    "nov_paid": false,
    "client": "Crescent Consultants",
    "email": "hassan@crescentconsultantsllc.com",
@@ -2262,11 +2248,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:45Z"
+   "synced": "2026-12-03T21:11:26Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 247,
+   "days_since_paid": 249,
    "nov_paid": false,
    "client": "Pete Nichols",
    "email": "rich@sustainablematerials.com",
@@ -2284,11 +2270,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:46Z"
+   "synced": "2026-12-03T21:11:27Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 41,
+   "days_since_paid": 43,
    "nov_paid": false,
    "client": "Josh Leitz",
    "email": "josh@schoolsplp.com",
@@ -2306,11 +2292,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:46Z"
+   "synced": "2026-12-03T21:11:28Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 116,
+   "days_since_paid": 118,
    "nov_paid": false,
    "client": "josh@mydancelocker.com",
    "email": "josh@mydancelocker.com",
@@ -2328,11 +2314,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:47Z"
+   "synced": "2026-12-03T21:11:28Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 258,
+   "days_since_paid": 260,
    "nov_paid": false,
    "client": "sami@rcelive.com",
    "email": "sami@rcelive.com",
@@ -2350,11 +2336,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:48Z"
+   "synced": "2026-12-03T21:11:29Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 13,
+   "days_since_paid": 15,
    "nov_paid": true,
    "client": "erlingk@telus.net",
    "email": "erlingk@telus.net",
@@ -2374,11 +2360,11 @@
    "next_amt": 120,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:49Z"
+   "synced": "2026-12-03T21:11:30Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 2,
+   "days_since_paid": 4,
    "nov_paid": true,
    "client": "Timothy C Williams",
    "email": "tim.williams@panteratech.net",
@@ -2398,11 +2384,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:50Z"
+   "synced": "2026-12-03T21:11:31Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 14,
+   "days_since_paid": 16,
    "nov_paid": true,
    "client": "Eric Hendriks",
    "email": "eric@vennleyrd.com",
@@ -2422,11 +2408,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:51Z"
+   "synced": "2026-12-03T21:11:32Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 21,
+   "days_since_paid": 23,
    "nov_paid": true,
    "client": "Joshua Bopp",
    "email": "josh@aduvo.com",
@@ -2446,11 +2432,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:52Z"
+   "synced": "2026-12-03T21:11:33Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 105,
+   "days_since_paid": 107,
    "nov_paid": false,
    "client": "dan@azureau.com",
    "email": "dan@azureau.com",
@@ -2468,11 +2454,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:52Z"
+   "synced": "2026-12-03T21:11:34Z"
   },
   {
-   "interval": "month",
-   "days_since_paid": 27,
+   "interval": "none",
+   "days_since_paid": 29,
    "nov_paid": true,
    "client": "Devis (Gavin Nathan)",
    "email": "gnathan1481@proton.me",
@@ -2482,21 +2468,19 @@
    "tag": "",
    "last_paid_date": "2026-11-04",
    "last_paid_amt": 1000,
-   "unpaid_months": [
-    "2026-12"
-   ],
-   "open_inv": 1,
-   "owed": 1000,
-   "voided_inv": 0,
-   "next_date": "2026-12-31",
-   "next_amt": 1000,
-   "sub_status": "past_due",
+   "unpaid_months": [],
+   "open_inv": 0,
+   "owed": 0,
+   "voided_inv": 1,
+   "next_date": null,
+   "next_amt": 0,
+   "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:53Z"
+   "synced": "2026-12-03T21:11:34Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 43,
+   "days_since_paid": 45,
    "nov_paid": false,
    "client": "Frozen Cape (Evalue Praxis)",
    "email": "kari@frozencape.com",
@@ -2518,11 +2502,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:54Z"
+   "synced": "2026-12-03T21:11:35Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 107,
+   "days_since_paid": 109,
    "nov_paid": false,
    "client": "Dennis Finley (Synergos) — DISPUTE",
    "email": "finleyde@gmail.com",
@@ -2545,11 +2529,11 @@
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:55Z"
+   "synced": "2026-12-03T21:11:36Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 25,
+   "days_since_paid": 27,
    "nov_paid": true,
    "client": "Brian J Cope",
    "email": "brian.cope@gmail.com",
@@ -2570,11 +2554,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:56Z"
+   "synced": "2026-12-03T21:11:37Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 29,
+   "days_since_paid": 1,
    "nov_paid": true,
    "client": "Andrew Rosser",
    "email": "drew@zimmzbbq.com",
@@ -2582,24 +2566,23 @@
    "am": "Mireya",
    "conf": "v",
    "tag": "",
-   "last_paid_date": "2026-11-02",
+   "last_paid_date": "2026-12-02",
    "last_paid_amt": 800,
    "unpaid_months": [
-    "2026-09",
-    "2026-12"
+    "2026-09"
    ],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 0,
-   "next_date": "2026-12-02",
+   "next_date": "2027-01-02",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:57Z"
+   "synced": "2026-12-03T21:11:37Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Delirium Media",
    "email": "info@deliriummedia.com",
@@ -2620,11 +2603,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:08:57Z"
+   "synced": "2026-12-03T21:11:38Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 183,
+   "days_since_paid": 185,
    "nov_paid": false,
    "client": "Vend Guys",
    "email": "charlie@vendguys.com",
@@ -2640,18 +2623,18 @@
     "2026-11",
     "2026-12"
    ],
-   "open_inv": 4,
-   "owed": 5000,
+   "open_inv": 3,
+   "owed": 3750,
    "voided_inv": 1,
    "next_date": "2027-01-01",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:58Z"
+   "synced": "2026-12-03T21:11:39Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 71,
+   "days_since_paid": 73,
    "nov_paid": false,
    "client": "Pure Manufacturing",
    "email": "ken@puremanufacturing.com",
@@ -2673,11 +2656,11 @@
    "next_amt": 1500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:08:59Z"
+   "synced": "2026-12-03T21:11:40Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 139,
+   "days_since_paid": 141,
    "nov_paid": false,
    "client": "Cool Sculpting Everything",
    "email": "chris@coolsculptingeverything.com",
@@ -2700,11 +2683,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:00Z"
+   "synced": "2026-12-03T21:11:41Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 61,
+   "days_since_paid": 63,
    "nov_paid": false,
    "client": "High Street Insurance",
    "email": "accounting@highstreetinsurance.com",
@@ -2726,11 +2709,11 @@
    "next_amt": 1350,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:01Z"
+   "synced": "2026-12-03T21:11:42Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 64,
+   "days_since_paid": 66,
    "nov_paid": false,
    "client": "Joe Perlinger (People Corp)",
    "email": "accountspayable@peoplecorporation.com",
@@ -2752,11 +2735,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-01T21:09:02Z"
+   "synced": "2026-12-03T21:11:43Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 74,
+   "days_since_paid": 76,
    "nov_paid": false,
    "client": "Doyin Fash",
    "email": "info@doyinfash.com",
@@ -2778,11 +2761,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:03Z"
+   "synced": "2026-12-03T21:11:44Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 189,
+   "days_since_paid": 191,
    "nov_paid": false,
    "client": "Mathew David",
    "email": "info@cybertechspace.ca",
@@ -2800,11 +2783,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:04Z"
+   "synced": "2026-12-03T21:11:44Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 66,
+   "days_since_paid": 68,
    "nov_paid": false,
    "client": "TH Financial",
    "email": "jtaylor@thfr.co.uk",
@@ -2826,11 +2809,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:04Z"
+   "synced": "2026-12-03T21:11:45Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 64,
+   "days_since_paid": 66,
    "nov_paid": false,
    "client": "Data Direct",
    "email": "adam.ferris@datadirect.co.uk",
@@ -2852,11 +2835,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:05Z"
+   "synced": "2026-12-03T21:11:46Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 90,
+   "days_since_paid": 92,
    "nov_paid": false,
    "client": "One Wheeled Haystack",
    "email": "info@onewheeledhaystacklabs.com",
@@ -2871,18 +2854,18 @@
     "2026-11",
     "2026-12"
    ],
-   "open_inv": 2,
-   "owed": 1000,
+   "open_inv": 3,
+   "owed": 1500,
    "voided_inv": 0,
-   "next_date": "2026-12-02",
+   "next_date": "2027-01-02",
    "next_amt": 500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:06Z"
+   "synced": "2026-12-03T21:11:47Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 47,
+   "days_since_paid": 49,
    "nov_paid": false,
    "client": "Paul Richardson",
    "email": "paul.richardson4337@gmail.com",
@@ -2900,11 +2883,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:07Z"
+   "synced": "2026-12-03T21:11:48Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 187,
+   "days_since_paid": 189,
    "nov_paid": false,
    "client": "Graph Project Solutions Bt.",
    "email": "csaba.nagy@graphprojects.hu",
@@ -2922,11 +2905,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:08Z"
+   "synced": "2026-12-03T21:11:48Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 2,
+   "days_since_paid": 4,
    "nov_paid": true,
    "client": "Albert C. Veirs",
    "email": "kman@exact.digital",
@@ -2946,11 +2929,11 @@
    "next_amt": 1800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:08Z"
+   "synced": "2026-12-03T21:11:49Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 5,
+   "days_since_paid": 7,
    "nov_paid": true,
    "client": "Tomoe Engineering",
    "email": "ichinose@me.tomo-e.co.jp",
@@ -2971,11 +2954,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:09Z"
+   "synced": "2026-12-03T21:11:50Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Andres Salgado",
    "email": "andres.salgado@stratiumpartners.ai",
@@ -2995,11 +2978,11 @@
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:10Z"
+   "synced": "2026-12-03T21:11:51Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Established Steps, LLC",
    "email": "chris@establishedstepscoaching.com",
@@ -3021,11 +3004,11 @@
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:11Z"
+   "synced": "2026-12-03T21:11:52Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 49,
+   "days_since_paid": 51,
    "nov_paid": false,
    "client": "Audenas Consulting",
    "email": "pete@remotecontroller.com",
@@ -3046,11 +3029,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:12Z"
+   "synced": "2026-12-03T21:11:53Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 2,
+   "days_since_paid": 4,
    "nov_paid": true,
    "client": "Edward Ondy EMA Construction Services",
    "email": "edondy@emaconstruction.com",
@@ -3070,11 +3053,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:13Z"
+   "synced": "2026-12-03T21:11:53Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 7,
+   "days_since_paid": 9,
    "nov_paid": true,
    "client": "Alan Tucker",
    "email": "altux210@gmail.com",
@@ -3094,11 +3077,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:13Z"
+   "synced": "2026-12-03T21:11:54Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 16,
+   "days_since_paid": 18,
    "nov_paid": true,
    "client": "Peter G Lambert",
    "email": "pglambert14@gmail.com",
@@ -3119,11 +3102,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:14Z"
+   "synced": "2026-12-03T21:11:55Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 12,
+   "days_since_paid": 14,
    "nov_paid": true,
    "client": "Beta Breakers",
    "email": "edomingo@betabreakers.com",
@@ -3136,18 +3119,18 @@
    "unpaid_months": [
     "2026-12"
    ],
-   "open_inv": 0,
-   "owed": 0,
+   "open_inv": 1,
+   "owed": 800,
    "voided_inv": 0,
-   "next_date": "2026-12-02",
+   "next_date": "2027-01-02",
    "next_amt": 800,
-   "sub_status": "active",
+   "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:15Z"
+   "synced": "2026-12-03T21:11:56Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 62,
+   "days_since_paid": 64,
    "nov_paid": false,
    "client": "Raphael Sadiwa",
    "email": "raphaelsadiwa@yahoo.com",
@@ -3169,11 +3152,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:16Z"
+   "synced": "2026-12-03T21:11:57Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 10,
+   "days_since_paid": 12,
    "nov_paid": true,
    "client": "Jeff Riggs",
    "email": "jriggs@thorntonlabs.io",
@@ -3193,11 +3176,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:17Z"
+   "synced": "2026-12-03T21:11:58Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 21,
+   "days_since_paid": 23,
    "nov_paid": true,
    "client": "Bruce Goldstein",
    "email": "skysthelimit1@hotmail.com",
@@ -3217,11 +3200,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:18Z"
+   "synced": "2026-12-03T21:11:58Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 15,
+   "days_since_paid": 17,
    "nov_paid": true,
    "client": "Paul Perrino",
    "email": "paul@confabforplanners.com",
@@ -3241,11 +3224,11 @@
    "next_amt": 750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:19Z"
+   "synced": "2026-12-03T21:11:59Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 12,
+   "days_since_paid": 14,
    "nov_paid": true,
    "client": "Chris Stanislawek",
    "email": "chris@winback.chat",
@@ -3265,11 +3248,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:20Z"
+   "synced": "2026-12-03T21:12:00Z"
   },
   {
-   "interval": "month",
-   "days_since_paid": 10,
+   "interval": "none",
+   "days_since_paid": 12,
    "nov_paid": true,
    "client": "Christopher Smalley",
    "email": "chris@bostonhealthyvending.com",
@@ -3279,21 +3262,19 @@
    "tag": "",
    "last_paid_date": "2026-11-21",
    "last_paid_amt": 500,
-   "unpaid_months": [
-    "2026-12"
-   ],
+   "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
    "voided_inv": 0,
-   "next_date": "2026-12-21",
-   "next_amt": 500,
-   "sub_status": "active",
+   "next_date": null,
+   "next_amt": 0,
+   "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:20Z"
+   "synced": "2026-12-03T21:12:01Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 126,
+   "days_since_paid": 128,
    "nov_paid": false,
    "client": "chris@growtal.com",
    "email": "chris@growtal.com",
@@ -3311,11 +3292,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:21Z"
+   "synced": "2026-12-03T21:12:02Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 140,
+   "days_since_paid": 142,
    "nov_paid": false,
    "client": "Steve Clute",
    "email": "steve@healthefirst.com",
@@ -3333,11 +3314,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:22Z"
+   "synced": "2026-12-03T21:12:03Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 267,
+   "days_since_paid": 269,
    "nov_paid": false,
    "client": "Chris Porosky",
    "email": "chris@rrnworks.com",
@@ -3355,11 +3336,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:23Z"
+   "synced": "2026-12-03T21:12:04Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 275,
+   "days_since_paid": 277,
    "nov_paid": false,
    "client": "charlie@doitmarketing.com",
    "email": "charlie@doitmarketing.com",
@@ -3377,11 +3358,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:24Z"
+   "synced": "2026-12-03T21:12:04Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 145,
+   "days_since_paid": 147,
    "nov_paid": false,
    "client": "Joe Perlinger",
    "email": "joe@perlingergroup.com",
@@ -3399,11 +3380,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:25Z"
+   "synced": "2026-12-03T21:12:05Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 167,
+   "days_since_paid": 169,
    "nov_paid": false,
    "client": "paul@thelightdigital.com",
    "email": "paul@thelightdigital.com",
@@ -3421,11 +3402,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:26Z"
+   "synced": "2026-12-03T21:12:06Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 185,
+   "days_since_paid": 187,
    "nov_paid": false,
    "client": "ken@enhancefinancial.ca",
    "email": "ken@enhancefinancial.ca",
@@ -3443,11 +3424,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:27Z"
+   "synced": "2026-12-03T21:12:07Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 270,
+   "days_since_paid": 272,
    "nov_paid": false,
    "client": "John Perlinger",
    "email": "john+1@wishpond.com",
@@ -3465,11 +3446,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:28Z"
+   "synced": "2026-12-03T21:12:08Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 9,
+   "days_since_paid": 11,
    "nov_paid": true,
    "client": "chris@esaconnection.com",
    "email": "chris@esaconnection.com",
@@ -3487,11 +3468,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:29Z"
+   "synced": "2026-12-03T21:12:09Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 27,
+   "days_since_paid": 29,
    "nov_paid": true,
    "client": "Better Biz Me Ltd",
    "email": "contact@qcdocu.com",
@@ -3511,11 +3492,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:29Z"
+   "synced": "2026-12-03T21:12:10Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 17,
+   "days_since_paid": 19,
    "nov_paid": true,
    "client": "chris@threshold.cc",
    "email": "chris@threshold.cc",
@@ -3535,11 +3516,11 @@
    "next_amt": 80,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:30Z"
+   "synced": "2026-12-03T21:12:11Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 12,
+   "days_since_paid": 14,
    "nov_paid": true,
    "client": "paul@paperspace.com",
    "email": "paul@paperspace.com",
@@ -3559,11 +3540,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:31Z"
+   "synced": "2026-12-03T21:12:11Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 245,
+   "days_since_paid": 247,
    "nov_paid": false,
    "client": "paul@continual.ly",
    "email": "paul@continual.ly",
@@ -3581,11 +3562,11 @@
    "next_amt": 288,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:32Z"
+   "synced": "2026-12-03T21:12:12Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 144,
+   "days_since_paid": 146,
    "nov_paid": false,
    "client": "Austen Goodson",
    "email": "kagi.9uwq6@passmail.net",
@@ -3603,11 +3584,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:33Z"
+   "synced": "2026-12-03T21:12:13Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 114,
+   "days_since_paid": 116,
    "nov_paid": false,
    "client": "DFS Interpreting",
    "email": "dave@dfsinterpreting.com",
@@ -3630,11 +3611,11 @@
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:34Z"
+   "synced": "2026-12-03T21:12:14Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 9,
+   "days_since_paid": 11,
    "nov_paid": true,
    "client": "Randall Loaiza (Labot)",
    "email": "facturaelectronica.labot@gmail.com",
@@ -3649,18 +3630,18 @@
     "2026-10",
     "2026-12"
    ],
-   "open_inv": 3,
-   "owed": 3000,
+   "open_inv": 2,
+   "owed": 2000,
    "voided_inv": 3,
    "next_date": "2026-12-31",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:35Z"
+   "synced": "2026-12-03T21:12:15Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 134,
+   "days_since_paid": 136,
    "nov_paid": false,
    "client": "Materials Platform for Data Science LLC",
    "email": "admin@mpds.io",
@@ -3678,11 +3659,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:35Z"
+   "synced": "2026-12-03T21:12:15Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 176,
+   "days_since_paid": 178,
    "nov_paid": false,
    "client": "Samuel KABUGO",
    "email": "samuel@sanneconsultancy.com",
@@ -3700,11 +3681,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:36Z"
+   "synced": "2026-12-03T21:12:16Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 53,
+   "days_since_paid": 55,
    "nov_paid": false,
    "client": "Check Plus",
    "email": "asher@checkplusapp.com",
@@ -3726,11 +3707,11 @@
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:37Z"
+   "synced": "2026-12-03T21:12:17Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 207,
+   "days_since_paid": 209,
    "nov_paid": false,
    "client": "Agha Raza",
    "email": "aamir@puroxklean.com",
@@ -3748,11 +3729,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:38Z"
+   "synced": "2026-12-03T21:12:18Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 109,
+   "days_since_paid": 111,
    "nov_paid": false,
    "client": "BRODIE LEVADNUK",
    "email": "brodie@supersimplellc.com",
@@ -3770,11 +3751,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:39Z"
+   "synced": "2026-12-03T21:12:18Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 38,
+   "days_since_paid": 40,
    "nov_paid": false,
    "client": "Brad Cooper",
    "email": "cooper9672@bdmtax.com",
@@ -3795,11 +3776,11 @@
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:39Z"
+   "synced": "2026-12-03T21:12:19Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 12,
+   "days_since_paid": 14,
    "nov_paid": true,
    "client": "Procesos y Acabados en Artes Graficas SA de CV",
    "email": "flores.jo@paagsa.com",
@@ -3819,11 +3800,11 @@
    "next_amt": 100,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:40Z"
+   "synced": "2026-12-03T21:12:20Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 4,
+   "days_since_paid": 6,
    "nov_paid": true,
    "client": "Davis Apex (Cornelius Davis)",
    "email": "drdavis1906@gmail.com",
@@ -3843,11 +3824,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:41Z"
+   "synced": "2026-12-03T21:12:21Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 15,
+   "days_since_paid": 17,
    "nov_paid": true,
    "client": "Tess Woods PR LLC",
    "email": "tessmeyers@gmail.com",
@@ -3867,11 +3848,11 @@
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:42Z"
+   "synced": "2026-12-03T21:12:22Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 33,
+   "days_since_paid": 35,
    "nov_paid": false,
    "client": "Deborah Norcini",
    "email": "ctlgraphicsroom@gmail.com",
@@ -3892,11 +3873,11 @@
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:43Z"
+   "synced": "2026-12-03T21:12:23Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Gerald H.Mosely",
    "email": "gmoz88@gmail.com",
@@ -3916,11 +3897,11 @@
    "next_amt": 1200,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:44Z"
+   "synced": "2026-12-03T21:12:24Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 190,
+   "days_since_paid": 192,
    "nov_paid": false,
    "client": "Xiggit (Michael Blanton)",
    "email": "michael@xiggit.com",
@@ -3938,11 +3919,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:45Z"
+   "synced": "2026-12-03T21:12:24Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "State of Digital Publishing",
    "email": "vahe@stateofdigitalpublishing.com",
@@ -3962,11 +3943,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:46Z"
+   "synced": "2026-12-03T21:12:25Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 7,
+   "days_since_paid": 9,
    "nov_paid": true,
    "client": "Mark Sblendorio",
    "email": "mark@seasidesilkscreening.com",
@@ -3986,11 +3967,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:46Z"
+   "synced": "2026-12-03T21:12:26Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 38,
+   "days_since_paid": 40,
    "nov_paid": false,
    "client": "CinnBar Partners",
    "email": "tolioson@cinnbarrpartners.com",
@@ -4011,11 +3992,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:47Z"
+   "synced": "2026-12-03T21:12:27Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 16,
+   "days_since_paid": 18,
    "nov_paid": true,
    "client": "David King",
    "email": "dave@ifrate.ca",
@@ -4035,11 +4016,11 @@
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:09:48Z"
+   "synced": "2026-12-03T21:12:28Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 12,
+   "days_since_paid": 14,
    "nov_paid": true,
    "client": "Jerry Lewis",
    "email": "globalc@ak.net",
@@ -4059,11 +4040,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:49Z"
+   "synced": "2026-12-03T21:12:29Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 58,
+   "days_since_paid": 60,
    "nov_paid": false,
    "client": "Living Medicine (Sandra Newes)",
    "email": "snewes@gmail.com",
@@ -4085,11 +4066,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:50Z"
+   "synced": "2026-12-03T21:12:29Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 6,
+   "days_since_paid": 8,
    "nov_paid": true,
    "client": "AAAHAR Software Services Inc",
    "email": "pchahal@aaahar.ca",
@@ -4109,11 +4090,11 @@
    "next_amt": 800,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:09:51Z"
+   "synced": "2026-12-03T21:12:30Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 235,
+   "days_since_paid": 237,
    "nov_paid": false,
    "client": "Leadthemconsulting.com",
    "email": "scott@leadthemconsulting.com",
@@ -4131,11 +4112,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:52Z"
+   "synced": "2026-12-03T21:12:31Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 168,
+   "days_since_paid": 170,
    "nov_paid": false,
    "client": "Incisiv",
    "email": "dave@incisiv.com",
@@ -4153,11 +4134,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:52Z"
+   "synced": "2026-12-03T21:12:32Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 82,
+   "days_since_paid": 84,
    "nov_paid": false,
    "client": "mark@partner-marketing.net",
    "email": "mark@partner-marketing.net",
@@ -4175,11 +4156,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:53Z"
+   "synced": "2026-12-03T21:12:33Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 157,
+   "days_since_paid": 159,
    "nov_paid": false,
    "client": "michael@blackboxleadership.com",
    "email": "michael@blackboxleadership.com",
@@ -4197,11 +4178,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:54Z"
+   "synced": "2026-12-03T21:12:34Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 171,
+   "days_since_paid": 173,
    "nov_paid": false,
    "client": "chrisc@iwswarehouse.com",
    "email": "chrisc@iwswarehouse.com",
@@ -4219,11 +4200,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:55Z"
+   "synced": "2026-12-03T21:12:34Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 185,
+   "days_since_paid": 187,
    "nov_paid": false,
    "client": "dave@davehewison.com",
    "email": "dave@davehewison.com",
@@ -4241,11 +4222,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:56Z"
+   "synced": "2026-12-03T21:12:35Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 185,
+   "days_since_paid": 187,
    "nov_paid": false,
    "client": "mark@mvpedits.com",
    "email": "mark@mvpedits.com",
@@ -4263,11 +4244,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:57Z"
+   "synced": "2026-12-03T21:12:36Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 235,
+   "days_since_paid": 237,
    "nov_paid": false,
    "client": "aaron@followthearc.com",
    "email": "aaron@followthearc.com",
@@ -4285,11 +4266,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:58Z"
+   "synced": "2026-12-03T21:12:37Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 2,
+   "days_since_paid": 4,
    "nov_paid": true,
    "client": "scott@truenorthoffgrid.com",
    "email": "scott@truenorthoffgrid.com",
@@ -4307,11 +4288,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:09:59Z"
+   "synced": "2026-12-03T21:12:38Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 16,
+   "days_since_paid": 18,
    "nov_paid": true,
    "client": "VASSEUR",
    "email": "c@cvconsultants.fr",
@@ -4331,11 +4312,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:00Z"
+   "synced": "2026-12-03T21:12:39Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 15,
+   "days_since_paid": 17,
    "nov_paid": true,
    "client": "Todd Deacon",
    "email": "todd@actionathleticwear.com",
@@ -4355,11 +4336,11 @@
    "next_amt": 100,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-01T21:10:01Z"
+   "synced": "2026-12-03T21:12:40Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Jacob Moroshek",
    "email": "jmoroshek@gmail.com",
@@ -4379,11 +4360,11 @@
    "next_amt": 50,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:01Z"
+   "synced": "2026-12-03T21:12:41Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 1,
+   "days_since_paid": 3,
    "nov_paid": true,
    "client": "Jacob Moroshek",
    "email": "jmoroshek@gmail.com",
@@ -4403,11 +4384,11 @@
    "next_amt": 50,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:02Z"
+   "synced": "2026-12-03T21:12:41Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 20,
+   "days_since_paid": 22,
    "nov_paid": true,
    "client": "365marketingllc.com",
    "email": "mark@365marketingllc.com",
@@ -4427,11 +4408,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:03Z"
+   "synced": "2026-12-03T21:12:42Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 70,
+   "days_since_paid": 72,
    "nov_paid": false,
    "client": "aaron@arpovo.com",
    "email": "aaron@arpovo.com",
@@ -4449,11 +4430,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:04Z"
+   "synced": "2026-12-03T21:12:43Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 214,
+   "days_since_paid": 216,
    "nov_paid": false,
    "client": "blue-puffin-media.com",
    "email": "aaron@blue-puffin-media.com",
@@ -4471,11 +4452,11 @@
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:05Z"
+   "synced": "2026-12-03T21:12:44Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 55,
+   "days_since_paid": 57,
    "nov_paid": false,
    "client": "joe.franco@tenstreet.com",
    "email": "joe.franco@tenstreet.com",
@@ -4493,11 +4474,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:06Z"
+   "synced": "2026-12-03T21:12:45Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 356,
+   "days_since_paid": 358,
    "nov_paid": false,
    "client": "Angeline  Pompei",
    "email": "angelinepompei@gmail.com",
@@ -4508,18 +4489,18 @@
    "last_paid_date": "2025-12-10",
    "last_paid_amt": 1250,
    "unpaid_months": [],
-   "open_inv": 1,
-   "owed": 1250,
+   "open_inv": 0,
+   "owed": 0,
    "voided_inv": 5,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:06Z"
+   "synced": "2026-12-03T21:12:45Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 378,
+   "days_since_paid": 380,
    "nov_paid": false,
    "client": "FONDAZIONE GENERATION ITALY",
    "email": "enrico@generation.org",
@@ -4537,11 +4518,11 @@
    "next_amt": 480,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:07Z"
+   "synced": "2026-12-03T21:12:46Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 136,
+   "days_since_paid": 138,
    "nov_paid": false,
    "client": "loren@lorenisrael.com",
    "email": "loren@lorenisrael.com",
@@ -4559,11 +4540,11 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:08Z"
+   "synced": "2026-12-03T21:12:47Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 121,
+   "days_since_paid": 123,
    "nov_paid": false,
    "client": "ryan@biorender.io",
    "email": "ryan@biorender.io",
@@ -4574,18 +4555,18 @@
    "last_paid_date": "2026-08-02",
    "last_paid_amt": 1728,
    "unpaid_months": [],
-   "open_inv": 3,
-   "owed": 68,
+   "open_inv": 2,
+   "owed": 46,
    "voided_inv": 0,
    "next_date": "2027-03-09",
    "next_amt": 1728,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:09Z"
+   "synced": "2026-12-03T21:12:48Z"
   },
   {
    "interval": "month",
-   "days_since_paid": 53,
+   "days_since_paid": 55,
    "nov_paid": false,
    "client": "Weblength Infonet (self-serve)",
    "email": "finance@joinsuperset.com",
@@ -4606,11 +4587,11 @@
    "next_amt": 59,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:10Z"
+   "synced": "2026-12-03T21:12:49Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 46,
+   "days_since_paid": 48,
    "nov_paid": false,
    "client": "news@aju.com",
    "email": "news@aju.com",
@@ -4628,11 +4609,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:11Z"
+   "synced": "2026-12-03T21:12:50Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 47,
+   "days_since_paid": 49,
    "nov_paid": false,
    "client": "news@jeraed.com",
    "email": "news@jeraed.com",
@@ -4650,11 +4631,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:11Z"
+   "synced": "2026-12-03T21:12:50Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 48,
+   "days_since_paid": 50,
    "nov_paid": false,
    "client": "jobs@fluent.com",
    "email": "jobs@fluent.com",
@@ -4672,11 +4653,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:12Z"
+   "synced": "2026-12-03T21:12:51Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 49,
+   "days_since_paid": 51,
    "nov_paid": false,
    "client": "hr@fluentlypros.com",
    "email": "hr@fluentlypros.com",
@@ -4694,11 +4675,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:13Z"
+   "synced": "2026-12-03T21:12:52Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 49,
+   "days_since_paid": 51,
    "nov_paid": false,
    "client": "kamaladavis231@gmail.com",
    "email": "kamaladavis231@gmail.com",
@@ -4716,11 +4697,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:14Z"
+   "synced": "2026-12-03T21:12:52Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 56,
+   "days_since_paid": 58,
    "nov_paid": false,
    "client": "news@workplaceguide.space",
    "email": "news@workplaceguide.space",
@@ -4738,11 +4719,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:14Z"
+   "synced": "2026-12-03T21:12:53Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 57,
+   "days_since_paid": 59,
    "nov_paid": false,
    "client": "hr@fluentlypro.com",
    "email": "hr@fluentlypro.com",
@@ -4760,11 +4741,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:15Z"
+   "synced": "2026-12-03T21:12:54Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 63,
+   "days_since_paid": 65,
    "nov_paid": false,
    "client": "recruiting@fluentlypro.com",
    "email": "recruiting@fluentlypro.com",
@@ -4782,11 +4763,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:16Z"
+   "synced": "2026-12-03T21:12:55Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 63,
+   "days_since_paid": 65,
    "nov_paid": false,
    "client": "hiring@fluentlypro.com",
    "email": "hiring@fluentlypro.com",
@@ -4804,11 +4785,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:16Z"
+   "synced": "2026-12-03T21:12:55Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 63,
+   "days_since_paid": 65,
    "nov_paid": false,
    "client": "zachyed@kapent.shop",
    "email": "zachyed@kapent.shop",
@@ -4826,11 +4807,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:17Z"
+   "synced": "2026-12-03T21:12:56Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 84,
+   "days_since_paid": 86,
    "nov_paid": false,
    "client": "rsmitb274@gmail.com",
    "email": "rsmitb274@gmail.com",
@@ -4848,11 +4829,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:18Z"
+   "synced": "2026-12-03T21:12:57Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 85,
+   "days_since_paid": 87,
    "nov_paid": false,
    "client": "usman1.sakariyah@gmail.com",
    "email": "usman1.sakariyah@gmail.com",
@@ -4870,11 +4851,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:19Z"
+   "synced": "2026-12-03T21:12:57Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 85,
+   "days_since_paid": 87,
    "nov_paid": false,
    "client": "gracecreatesjobs@gmail.com",
    "email": "gracecreatesjobs@gmail.com",
@@ -4892,11 +4873,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:19Z"
+   "synced": "2026-12-03T21:12:58Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 104,
+   "days_since_paid": 106,
    "nov_paid": false,
    "client": "ndaagency1@gmail.com",
    "email": "ndaagency1@gmail.com",
@@ -4907,18 +4888,18 @@
    "last_paid_date": "2026-08-19",
    "last_paid_amt": 0,
    "unpaid_months": [],
-   "open_inv": 1,
-   "owed": 1188,
+   "open_inv": 0,
+   "owed": 0,
    "voided_inv": 0,
    "next_date": "2027-09-02",
    "next_amt": 1188,
-   "sub_status": "past_due",
+   "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:20Z"
+   "synced": "2026-12-03T21:12:59Z"
   },
   {
    "interval": "year",
-   "days_since_paid": 85,
+   "days_since_paid": 87,
    "nov_paid": false,
    "client": "legoljordan@gmail.com",
    "email": "legoljordan@gmail.com",
@@ -4936,11 +4917,11 @@
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:21Z"
+   "synced": "2026-12-03T21:13:00Z"
   },
   {
    "interval": "none",
-   "days_since_paid": 444,
+   "days_since_paid": 446,
    "nov_paid": false,
    "client": "usmanayomide2000@gmail.com",
    "email": "usmanayomide2000@gmail.com",
@@ -4958,7 +4939,7 @@
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-01T21:10:21Z"
+   "synced": "2026-12-03T21:13:00Z"
   }
  ]
 }
