@@ -628,7 +628,7 @@ header::before{content:"";position:absolute;left:0;top:0;right:0;height:2px;back
 
     <div class="card-panel" style="display:block">
       <div class="card-panel-head"><h2 class="subsection-title">💸 Revenue — all clients: paying + unpaid · 127 paying · 55 overdue · $111.3K owed · $125.1K MRR</h2></div>
-      <div style="padding:0 14px 6px"><label style="font-size:11px;color:var(--muted);cursor:pointer"><input type="checkbox" id="glitchChk" onchange="setGlitch(this.checked)" style="vertical-align:-2px;margin-right:4px">show self-service / glitch (16)</label> <label style="font-size:11px;color:var(--muted);cursor:pointer;margin-left:16px"><input type="checkbox" id="hiddenChk" onchange="setHidden(this.checked)" style="vertical-align:-2px;margin-right:4px">show removed</label></div><div id="revDecRisk"></div>
+      <div style="padding:0 14px 6px"><label style="font-size:11px;color:var(--muted);cursor:pointer"><input type="checkbox" id="glitchChk" onchange="setGlitch(this.checked)" style="vertical-align:-2px;margin-right:4px">show self-service / glitch (16)</label> <label style="font-size:11px;color:var(--muted);cursor:pointer;margin-left:16px"><input type="checkbox" id="hiddenChk" onchange="setHidden(this.checked)" style="vertical-align:-2px;margin-right:4px">show removed</label> <label style="font-size:11px;color:var(--muted);cursor:pointer;margin-left:16px"><input type="checkbox" id="cancelChk" onchange="setCancelled(this.checked)" style="vertical-align:-2px;margin-right:4px">show cancelled in Stripe</label></div><div id="revDecRisk"></div>
       <div class="head-sub" style="font-size:11px;margin-top:8px;padding:0 14px 12px;color:var(--faint)">Click any client name to open its Stripe customer (live). <b>?</b> = AM unconfirmed (heuristic match, not from a verified sheet or SOW). Changing the AM moves the row to that section and syncs to the sheet. Live Stripe pull Nov 30 — ALL clients with open invoices, plus December billing (retention + payment-delayed). AM column is editable — assign the empty ones yourself. Signal: Overdue = failed payment · Payment delayed = we moved it, still billing · In retention = already in retention tab (will churn unless saved) · Voided = last invoice voided. Status dropdown is yours: will pay / cancelled / delayed / will cancel / financial constraints / for collection. <br>⚠ The 15 × $1,188 annual signups (fluentlypro / fluent.com / aju / jeraed / kapent + gmail aliases) are one operator signing up repeatedly — all failed first charge; recommend cancel + block, not assigning an AM. AMs confirmed Nov 30 in #fantastic-team: Randall/Labot → Tania · Robert Bess/Day One → Eduardo · Tive Tech → Estefanía.</div>
     </div>
 
@@ -1873,11 +1873,12 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     if(typeof syncToSheet==='function') syncToSheet();
   }
 
-  let showGlitch=false, showHidden=false;
+  let showGlitch=false, showHidden=false, showCancelled=false;
   window.LIVE=null;
   fetch('revenue-live.json?t='+Date.now()).then(r=>r.json()).then(j=>{window.LIVE=j;renderRevenue();}).catch(()=>{});
   function setGlitch(v){showGlitch=v;renderRevenue();}
   function setHidden(v){showHidden=v;renderRevenue();}
+  function setCancelled(v){showCancelled=v;renderRevenue();}
   function renderRevenue(){
     let drStatus={}, amAssign={};
     try{drStatus=JSON.parse(localStorage.getItem('piq_revstatus')||'{}');}catch(e){}
@@ -1892,9 +1893,9 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
 
     const SRC=(window.LIVE&&window.LIVE.rows)?window.LIVE.rows:null;
     const totOwed=REV_ALL.rows.reduce((s,r)=>s+r[3],0);
-    const kOwed=SRC?SRC.filter(r=>!showGlitch?r.tag!=='glitch':true).reduce((s,r)=>s+r.owed,0):totOwed;
-    const kInv=SRC?SRC.filter(r=>!showGlitch?r.tag!=='glitch':true).reduce((s,r)=>s+r.open_inv,0):REV_ALL.rows.reduce((s,r)=>s+r[2],0);
-    const novNo=SRC?SRC.filter(r=>(!showGlitch?r.tag!=='glitch':true)&&r.unpaid_months.includes('2026-11')).length:0;
+    const kOwed=SRC?SRC.filter(r=>(!showGlitch?r.tag!=='glitch':true)&&r.sub_status!=='canceled').reduce((s,r)=>s+r.owed,0):totOwed;
+    const kInv=SRC?SRC.filter(r=>(!showGlitch?r.tag!=='glitch':true)&&r.sub_status!=='canceled').reduce((s,r)=>s+r.open_inv,0):REV_ALL.rows.reduce((s,r)=>s+r[2],0);
+    const novNo=SRC?SRC.filter(r=>(!showGlitch?r.tag!=='glitch':true)&&r.sub_status!=='canceled'&&(r.unpaid_months.includes('2026-11')||!r.nov_paid)).length:0;
     const paidMrr=REV_ALL.rows.filter(r=>r[6]==='Paid').reduce((s,r)=>s+r[4],0);
     const noAm=SRC?SRC.filter(r=>!effAmLive(r)&&r.tag!=='glitch').length:REV_ALL.rows.filter(r=>!r[1]).length;
     document.getElementById('revKpis').innerHTML=
@@ -1916,7 +1917,9 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     if(SRC){
       const amap={};
       const hidden=state.revHidden||{};
-      SRC.forEach(r=>{ if(!showGlitch&&r.tag==='glitch')return; if(!showHidden&&hidden[r.email.toLowerCase()])return; const k=effAmLive(r);(amap[k]=amap[k]||[]).push(r);});
+      SRC.forEach(r=>{ if(!showGlitch&&r.tag==='glitch')return; if(!showHidden&&hidden[r.email.toLowerCase()])return;
+        if(!showCancelled && r.sub_status==='canceled') return;
+        const k=effAmLive(r);(amap[k]=amap[k]||[]).push(r);});
       AMORDER.filter(a=>amap[a]&&amap[a].length).forEach(a=>{
         const rs=amap[a];
         const sb=rs.reduce((s,r)=>s+r.owed,0), sn=rs.reduce((s,r)=>s+r.next_amt,0);
