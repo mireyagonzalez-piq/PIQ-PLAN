@@ -643,76 +643,31 @@ document.getElementById('code').addEventListener('keydown',e=>{if(e.key==='Enter
 
 function renderPriv(){
   const P=PRIV;
-  const rows=P.am_paying.filter(a=>a.am!=='Brian').map(a=>`<tr${a.am==='Eduardo'?' style="background:#eef1fb;font-weight:600"':''}>
-    <td>${esc(a.am)}${a.am==='Eduardo'?' <span class="tiny">(leaving)</span>':''}</td>
-    <td>${a.rows}</td>
-    <td><b>${a.paid_n}</b></td>
-    <td><b>${money(a.paid_mrr)}</b></td>
-    <td>${a.due_n} · ${money(a.due_mrr)}</td>
-    <td>${a.unver?'<span style="color:#8a5a10">'+a.unver+'</span>':'0'}</td>
-    <td>${a.stale}</td></tr>`).join('');
-  const recs='';
-  const inc=Object.entries(P.incoming).map(([k,v])=>`<tr><td><b>${esc(k)}</b></td><td>${v.n}</td><td>${money(v.mrr)}</td></tr>`).join('');
-  const rest=P.rest_sample.slice(0,40).map(r=>`<tr><td>${esc(r.client)}</td><td>${money(r.mrr)}</td>
-      <td class="tiny">${r.last_paid||'no payment on record'}</td>
-      <td class="tiny">${esc(r.check==='no stripe id'?'no Stripe ID on the tab':(r.next?('next '+r.next):'no next charge'))}</td></tr>`).join('');
-
+  const bal=(P.balance||[]).map(b=>`<tr>
+      <td><b>${esc(b.am)}</b></td>
+      <td>${money(b.before)}</td>
+      <td>${b.gets_n} acct · ${money(b.gets_mrr)}</td>
+      <td><b>${money(b.after)}</b></td></tr>`).join('');
+  const bob=(P.bob||[]).map(b=>`<tr>
+      <td><b>${esc(b.am)}</b></td>
+      <td>${money(b.active_mrr)}</td>
+      <td><b>${money(b.bum)}</b></td>
+      <td class="tiny">${esc(b.range||'—')}</td></tr>`).join('');
   document.getElementById('privbody').innerHTML=`
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px">
-      <h2 style="margin:0;font-size:24px">Paying clients by AM — Stripe, ${esc(P.period)}</h2>
+      <h2 style="margin:0;font-size:24px">Where everyone lands</h2>
       <button onclick="document.getElementById('privpanel').style.display='none'" style="margin-left:auto;background:#fff;border:1px solid #e3e7f3;border-radius:9px;padding:8px 14px;cursor:pointer">Close</button>
     </div>
-    <div class="subline">Private — do not forward. Counts are <b>clients who actually paid in Stripe</b> inside the period, not sheet MRR. Lorena excluded (no longer an AM).</div>
+    <div class="subline">Private — do not forward.</div>
 
-    <div class="card" style="border-color:#f4dcb4;margin-bottom:16px">
-      <h3>Read the period before you read the table</h3>
-      <div class="tiny" style="line-height:1.7">
-        The window is <b>18 Nov – 17 Dec 2026</b> and today is <b>9 December</b> — so it is two-thirds complete. "Paid" counts a cleared Stripe payment between 18 Nov and today. Clients billed on the 17th or earlier fall <i>outside</i> the window on the left side, and anyone billed 10–17 Dec hasn't been charged yet — that is the "due by 17 Dec" column.<br>
-        <b>"Unverifiable" is not "unpaid."</b> Those clients have no Stripe customer ID on their AM tab, so nothing can be confirmed either way. Roberto's number is hit hardest — ${'30'} of his ${'56'} rows carry no Stripe ID.
-      </div>
-    </div>
+    <h3 class="sect">Balance after Eduardo's 13 accounts</h3>
+    <table><thead><tr><th>AM</th><th>Book today</th><th>Receives</th><th>New total</th></tr></thead><tbody>${bal}</tbody></table>
+    <div class="tiny" style="margin-top:8px">$10,100 is moving against an $18,400 spread between the heaviest and the lightest book. The pool lands on Maria and Tania because they sit furthest below Roberto and Estefania — it narrows the gap and cannot close it. If you want them level, the remainder has to come out of a reassignment, not out of Eduardo's book.</div>
 
-    <h3 class="sect">Paying clients by AM</h3>
-    <table><thead><tr><th>AM</th><th>Live rows</th><th>Paid since 18 Nov</th><th>MRR paid</th><th>Due by 17 Dec</th><th>Unverifiable</th><th>Stale</th></tr></thead>
-    <tbody>${rows}</tbody></table>
-    <div class="tiny" style="margin-top:6px">Stale = verified in Stripe, live subscription, but nothing cleared in the window and nothing due before 17 Dec.</div>
+    <h3 class="sect">Each AM's book</h3>
+    <table><thead><tr><th>AM</th><th>Active MRR</th><th>Book under management</th><th>Sheet rows</th></tr></thead><tbody>${bob}</tbody></table>
+    <div class="tiny" style="margin-top:8px">Book under management = everything not cancelled: active, retention, onboarding, offboarding, paused, fee-paused. Santiago and Lorena are out — neither is an AM here.</div>`;
 
-    <h3 class="sect">Balance — where everyone lands after Eduardo's accounts</h3>
-    <table><thead><tr><th>AM</th><th>Book today</th><th>Receives</th><th>New total</th></tr></thead><tbody>
-    ${(P.balance||[]).map(b=>`<tr><td><b>${esc(b.am)}</b></td><td>${money(b.before)}</td><td>${b.gets_n} acct · ${money(b.gets_mrr)}</td><td><b>${money(b.after)}</b></td></tr>`).join('')}
-    </tbody></table>
-    <div class="tiny" style="margin-top:6px">The pool is $10,100 against an $18,400 spread between the heaviest and lightest book, so it narrows the gap but cannot close it. Maria and Tania take the accounts because they sit furthest below Roberto and Estefania.</div>
-
-    <h3 class="sect">Each AM's live book (top block of their tab only)</h3>
-    <table><thead><tr><th>AM</th><th>Active MRR</th><th>Book under management</th><th>Accounts in top block</th><th>Sheet range</th></tr></thead><tbody>
-    ${(P.bob||[]).map(b=>`<tr><td><b>${esc(b.am)}</b></td><td>${money(b.active_mrr)}</td><td><b>${money(b.bum)}</b></td><td>${b.n}</td><td class="tiny">${esc(b.range||'—')}</td></tr>`).join('')}
-    </tbody></table>
-    <div class="tiny" style="margin-top:6px">"Book under management" = everything not cancelled: active, retention, onboarding, offboarding, paused and fee-paused. "Accounts in top block" is the strict contiguous block at the top of each tab — for Roberto it undercounts badly (his below-break Active rows carry $17,650 more), so use the money columns, not the counts.</div>
-    <div class="tiny" style="margin-top:6px">${esc((P.bob_problems||[]).join(' ').slice(0,600))}</div>
-
-    <h3 class="sect">Eduardo's paying pool — what actually moves</h3>
-    <div class="overview-cards">
-      <div class="stat ok"><b>${P.pool.paid_n}</b><span>Paid since 18 Nov · ${money(P.pool.paid_mrr)}</span></div>
-      <div class="stat amb"><b>${P.pool.due_n}</b><span>Due before 17 Dec · ${money(P.pool.due_mrr)}</span></div>
-      <div class="stat warn"><b>${P.pool.rest_n}</b><span>Not paying · ${money(P.pool.rest_mrr)}</span></div>
-    </div>
-    <div class="tiny" style="margin-bottom:16px">Only the first two groups are worth assigning. The third is ${P.pool.rest_n} accounts carrying ${money(P.pool.rest_mrr)} of sheet MRR that Stripe does not support — chase or close them separately; they should not dilute anyone's new book.</div>
-
-    <div class="tiny" style="margin-top:10px">Placement now lives on the public side — AMs can see which clients they are picking up.</div>
-
-    <h3 class="sect">The ${P.pool.rest_n} that are not moving — chase or close</h3>
-    <table><thead><tr><th>Client</th><th>Sheet MRR</th><th>Last payment</th><th>Stripe view</th></tr></thead><tbody>${rest}</tbody></table>
-
-    <div class="card" style="margin-top:18px">
-      <h3>Caveats that decide whether these numbers are fair</h3>
-      <div class="tiny" style="line-height:1.7">
-        · A client who paid on 14 Nov shows as stale even though they are perfectly current — the window cuts at 18 Nov.<br>
-        · A client billed on the 17th is counted as "due", not "paid", until that date passes.<br>
-        · Some AMs bill from more than one Stripe account; where the key cannot read a customer it is recorded as unverifiable, never as unpaid.<br>
-        · Cancelled and "cancelled - still working" rows are excluded from every figure here.<br>
-        · Do not use this to rank people until the unverifiable rows are resolved — Roberto in particular looks worse than he is.
-      </div>
-    </div>`;
   document.getElementById('privpanel').style.display='block';
   window.scrollTo(0,0);
 }
