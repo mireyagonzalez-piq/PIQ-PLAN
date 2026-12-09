@@ -1,34 +1,34 @@
-# Handover — Tania Gonzalez
+# Tania Gonzalez — paying clients to verify
 
-Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
+Checklist for November 18 – December 9. If a client paid and isn't here, tell me and I'll add them.
 
-**1 accounts · $800/mo**
+## Paid between 18 Nov and 9 Dec — 10 clients · $9,050
 
-## Billing Doctor
+| Client | Paid | Last payment |
+|---|---|---|
+| Davis Apex Strategies LLC | $1,500 | 2026-11-27 |
+| CP&P Development | $1,200 | 2026-11-30 |
+| SODP Media - State of Digital Publishing | $1,000 | 2026-11-30 |
+| Seaside Silk Screening | $1,000 | 2026-11-24 |
+| LabotBiank | $1,000 | 2026-11-22 |
+| Datman | $900 | 2026-12-02 |
+| AAHAR Software Services Inc | $800 | 2026-11-25 |
+| NorthStar ATM | $800 | 2026-11-19 |
+| Delirium Media | $800 | 2026-11-30 |
+| Purple Brain | $50 | 2026-11-30 |
 
-- **Status:** Paid — transfers — paid 2026-11-12 (just before the 18 Nov payroll cut)
-- **MRR:** $800  |  last paid: 2026-11-12  |  next charge: 2026-12-12
-- **What they do (from the worksheet):** We help healthcare practices increase profitability, improve cash flow, and operate more efficiently through a combination of practice consulting and revenue cycle management services. Our team works alongside practice owners and administrators to identify revenue leaks, optimize workflows, improve insurance collections, strengthen financial performance, and create systems that support long-term g
-- **Audience:** 1. Behavioral Health 2. ABA Therapy 3. Dental Offices 4. Dental Groups 5. Federally Qualified Health Centers 2. How large are the businesses you are looking to target and where are they located? (Eg. As little as 1 person and up to 500 employees. *NOTE: thi
-- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. Dr.--decision maker 2. DDS–decision maker 3
-- **Prospects / month:** 500
-- **SDR on the worksheet:** Lina Shell
-- **Term:** 12 months
-- **Main contact:** Britton Fletchall bfletchall@thebillingdoc.org
-- **Also copies:** mfletchall@thebillingdoc.org
-- **SDR channel:** #sdr-the-billing-doc-deal
-- **Stripe:** https://dashboard.stripe.com/customers/cus_Uh1ux5ru6RIbYf
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1xMNWj-tjFx6Ab2WtwMCKf6KY_hRG2c_jXRl9LHa2LW0
+## Active subscription, paid in November, charges again in December — 5 clients · $3,700
 
-**Handover note:** Healthy, but the relationship had a scare: Myrna Fletchall sent 'Serious Concerns Regarding PersistIQ Performance' on Oct 28 and a call was set with Mireya. Resolved into Power Hour scheduling in Nov/Dec. Watch the volume narrative — the complaint was about week-7 send volume.
+| Client | November paid | Next charge | Amount |
+|---|---|---|---|
+| Ifrate | $1,000 | 2026-12-15 | $1,000 |
+| Tess Woods | $1,500 | 2026-12-16 | $1,500 |
+| DexStand LLC | $1,000 | 2026-12-16 | $1,000 |
+| CV Consulting | $100 | 2026-12-15 | $100 |
+| Athletic Wear | $100 | 2026-12-16 | $100 |
 
-**Client mood from the thread history:** at risk (signals: escalate, refund) — 24 messages read
+## Active but no payment in November — 3 clients (check these)
 
-**Email threads: 6 threads, 24 messages — full text in the zip**
-
-- preparation for Power Hour
-- Power Hour Scheduling
-- Follow-up items
-- Serious Concerns Regarding PersistIQ Performance
-- Fwd: Follow-Up from Today's Onboarding Call
-- Weekly PersistIQ Report
+- Cinn Barr Partners — last payment 2026-10-24, next 2026-12-24
+- Circle2Learn — last payment 2026-11-01, next 2027-01-01
+- Living Medicine — last payment 2026-10-04, next 2027-01-04

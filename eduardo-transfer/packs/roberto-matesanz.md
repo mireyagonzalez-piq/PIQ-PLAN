@@ -1,56 +1,32 @@
-# Handover — Roberto Matesanz
+# Roberto Matesanz — paying clients to verify
 
-Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
+Checklist for November 18 – December 9. If a client paid and isn't here, tell me and I'll add them.
 
-**2 accounts · $1,800/mo**
+## Paid between 18 Nov and 9 Dec — 10 clients · $11,200
 
-## Connected and Protected
+| Client | Paid | Last payment |
+|---|---|---|
+| Exact Digital | $1,800 | 2026-11-29 |
+| Beta Breakers | $1,600 | 2026-12-06 |
+| Stratium Partners | $1,450 | 2026-11-30 |
+| Vision Rehab | $1,250 | 2026-11-29 |
+| Hotbell - Worcester Douglas | $1,000 | 2026-11-24 |
+| CNJ Collectibles | $1,000 | 2026-11-30 |
+| EMA Construction | $1,000 | 2026-11-29 |
+| Thornton Labs | $800 | 2026-11-21 |
+| BNS Consulting | $800 | 2026-11-19 |
+| Boston Healthy Vending | $500 | 2026-11-21 |
 
-- **Status:** Paid — transfers — paid 2026-11-29
-- **MRR:** $1,000  |  last paid: 2026-11-29  |  next charge: 2026-12-29
-- **What they do (from the worksheet):** CE OneSource Warranty is a flexible, standalone homeowner warranty management platform designed specifically for owner/developers, condominium operators, HOAs, and residential communities managing warranty after construction turnover. The platform manages the complete warranty lifecycle—from claim intake and review through contractor coordination, documentation, reporting, verification, and closur
-- **Audience:** * Owner/Developer/Operators (ODOs) of luxury condominiums, * Master-planned communities * Townhomes and for-sale residential developments. We also target condominium associations, HOA-managed communities, and select hospitality/resort ownership groups that manage homeowner or owner warranty obligations. We are not currently targeting conventional apartment communities, stud
-- **Decision makers:** and/or buying influencers? Primary Decision Makers * Chief Operating Officer (COO) * President * Executive Vice President of Operations * Senior Vice President Operations * Chief Executive Officer (smaller organizations) * Owner / Principal * Managin
-- **Prospects / month:** 1500
-- **Term:** 3 months
-- **Main contact:** Remi LeBlanc (via G. drive-shares-dm-noreply@google.com
-- **SDR channel:** #piq-int-connected-and-protected
-- **Stripe:** https://dashboard.stripe.com/customers/cus_VX6k3gTYL9Z33X
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1b8mXsAyow5d6lnE2rJveLvmkEL9ZtqBZ
+## Active subscription, paid in November, charges again in December — 5 clients · $4,650
 
-**Handover note:** Billed $1,000/mo but not operational — onboarding never completed. The weekly numbers on the sheet for this account cannot be real. Fix before the client notices, and do not present performance data to them.
+| Client | November paid | Next charge | Amount |
+|---|---|---|---|
+| Approved Public Adjusters | $800 | 2026-12-10 | $800 |
+| Confab For Planners | $750 | 2026-12-16 | $750 |
+| Dancing Blender | $800 | 2026-12-10 | $800 |
+| HAL Systems | $800 | 2026-12-15 | $800 |
+| Mijenro | $1,500 | 2026-12-12 | $1,500 |
 
-**Client mood from the thread history:** at risk (signals: dispute, refund) — 12 messages read
+## Active but no payment in November — 1 clients (check these)
 
-**Email threads: 4 threads, 12 messages — full text in the zip**
-
-- Proposed Messaging for your campaign
-- Follow up items
-- Lead List for your campaign
-- Formal Demand for US$1,500 Refund - Charge on 24 October 2026
-
-## SelectWise
-
-- **Status:** Paid — transfers — paid 2026-11-09 (just before the 18 Nov payroll cut)
-- **MRR:** $800  |  last paid: 2026-11-09  |  next charge: 2026-12-09
-- **What they do (from the worksheet):** not in the worksheet
-- **Audience:** —
-- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. [Answer] 2. [Answer] 3. [Answer]
-- **Prospects / month:** 1000
-- **SDR on the worksheet:** Jane Larson
-- **Term:** 3 months
-- **SDR channel:** #sdr-select-wise
-- **Stripe:** https://dashboard.stripe.com/customers/cus_Vb9uYlnn1WqbgR
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1xMNWj-tjFx6Ab2WtwMCKf6KY_hRG2c_jXRl9LHa2LW0
-
-**Handover note:** Billed since Nov 6, unable to send. Fix mailboxes before the first check-in or the relationship starts on the wrong foot.
-
-**Client mood from the thread history:** positive — 7 messages read
-
-**Email threads: 5 threads, 7 messages — full text in the zip**
-
-- Follow up items
-- Invitation: Kickoff Call for Jan (SelectWise) - PersistIQ @ Tue Nov 3, 2026 11am - 12pm (CST) (Eduardo Carrillo)
-- Invitation: Kickoff Call for Jan (SelectWise) - PersistIQ @ Tue Nov 3, 2026 11am - 12pm (CST) (Eduardo Carrillo)
-- Reschedule Kickoff Call - PersistIQ
-- Canceled event: Kickoff Call for Jan (SelectWise) - PersistIQ @ Tue Nov 3, 2026 11am - 12pm (CST) (Eduardo Carrillo)
+- Injury Consulting LLC — last payment 2026-09-30, next 2026-12-30
