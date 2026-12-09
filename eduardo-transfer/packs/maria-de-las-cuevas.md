@@ -2,7 +2,7 @@
 
 Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
 
-**5 accounts · $5,450/mo**
+**8 accounts · $8,400/mo**
 
 ## Ai2000
 
@@ -50,6 +50,35 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 - Follow-up Items
 - Document shared with you: "oasis-technology-campaign-strategy.md"
 - Invitation: Kickoff Call for Onboarding Call for Oasis Technology - ... @ Fri Nov 27, 2026 11am - 12pm (CST) (Eduardo Carrillo)
+
+## Onsight Global Solutions
+
+- **Status:** Paid — transfers — paid 2026-11-18
+- **MRR:** $1,000  |  last paid: 2026-11-18  |  next charge: 2026-12-18
+- **What they do (from the worksheet):** On-Sight Global Solutions keeps people, property, and businesses safe. We provide full-service private security — armed guards, unarmed guards, mobile patrol, commercial security, construction site security, industrial security, and residential protection — so our clients can focus on running their business without worrying about theft, trespassing, liability, or safety threats. We're on-site, 24
+- **Audience:** WEED DISPENSERIES HOSPITALS MALLS CONSTRUCTION SITES HOTELS STRIP MALLS APARTMENTS BANKS WAREHOUSES FEDERAL CONTRACTS PORT OF TACOMA OFFICE BUILDINGS Additional industries: * Manufacturing / Industrial * Commercial Real Estate / Property Management
+- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. [GENERAL MANAGER] 2. [ACCOUNT MANAGERS ] 3.
+- **Prospects / month:** 1000
+- **SDR on the worksheet:** Jill Tate
+- **Term:** 3 months
+- **Main contact:** Rachell, me rachell@onsightglobalsolutions.com
+- **Also copies:** darrell@onsightglobalsolutions.com
+- **SDR channel:** #piq-int-onsight-global-solutions-deal
+- **Stripe:** https://dashboard.stripe.com/customers/cus_UivKShIBz5aejz
+- **Drive folder:** https://drive.google.com/drive/u/0/folders/1xMNWj-tjFx6Ab2WtwMCKf6KY_hRG2c_jXRl9LHa2LW0
+
+**Handover note:** Engaged client, flat results. Needs an angle reset, not more volume.
+
+**Client mood from the thread history:** positive — 17 messages read
+
+**Email threads: 6 threads, 17 messages — full text in the zip**
+
+- Following Up: New Campaign Launch Status
+- Re: Updated invitation: On-sight Global Solutions <> PersistIQ sync @ Wed Oct 14, 2026 1pm - 1:30pm (CST) (rachell@onsightglobalsolutions.com)
+- Expanding Our Outreach Strategy: LinkedIn Campaigns
+- Propose Messaging for your campaigns
+- Follow-up items
+- On-sight Global Solutions <> PersistIQ sync
 
 ## The Debate Network
 
@@ -108,31 +137,72 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 - Document shared with you: "ptsb-consulting-campaign-strategy.md"
 - Automatic reply: Proposed Messaging for your campaign
 
-## Billing Doctor
+## Connected and Protected
 
-- **Status:** Paid — transfers — paid 2026-11-12 (just before the 18 Nov payroll cut)
-- **MRR:** $800  |  last paid: 2026-11-12  |  next charge: 2026-12-12
-- **What they do (from the worksheet):** We help healthcare practices increase profitability, improve cash flow, and operate more efficiently through a combination of practice consulting and revenue cycle management services. Our team works alongside practice owners and administrators to identify revenue leaks, optimize workflows, improve insurance collections, strengthen financial performance, and create systems that support long-term g
-- **Audience:** 1. Behavioral Health 2. ABA Therapy 3. Dental Offices 4. Dental Groups 5. Federally Qualified Health Centers 2. How large are the businesses you are looking to target and where are they located? (Eg. As little as 1 person and up to 500 employees. *NOTE: thi
-- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. Dr.--decision maker 2. DDS–decision maker 3
-- **Prospects / month:** 500
-- **SDR on the worksheet:** Lina Shell
-- **Term:** 12 months
-- **Main contact:** Britton Fletchall bfletchall@thebillingdoc.org
-- **Also copies:** mfletchall@thebillingdoc.org
-- **SDR channel:** #sdr-the-billing-doc-deal
-- **Stripe:** https://dashboard.stripe.com/customers/cus_Uh1ux5ru6RIbYf
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1xMNWj-tjFx6Ab2WtwMCKf6KY_hRG2c_jXRl9LHa2LW0
+- **Status:** Paid — transfers — paid 2026-11-29
+- **MRR:** $1,000  |  last paid: 2026-11-29  |  next charge: 2026-12-29
+- **What they do (from the worksheet):** CE OneSource Warranty is a flexible, standalone homeowner warranty management platform designed specifically for owner/developers, condominium operators, HOAs, and residential communities managing warranty after construction turnover. The platform manages the complete warranty lifecycle—from claim intake and review through contractor coordination, documentation, reporting, verification, and closur
+- **Audience:** * Owner/Developer/Operators (ODOs) of luxury condominiums, * Master-planned communities * Townhomes and for-sale residential developments. We also target condominium associations, HOA-managed communities, and select hospitality/resort ownership groups that manage homeowner or owner warranty obligations. We are not currently targeting conventional apartment communities, stud
+- **Decision makers:** and/or buying influencers? Primary Decision Makers * Chief Operating Officer (COO) * President * Executive Vice President of Operations * Senior Vice President Operations * Chief Executive Officer (smaller organizations) * Owner / Principal * Managin
+- **Prospects / month:** 1500
+- **Term:** 3 months
+- **Main contact:** Remi LeBlanc (via G. drive-shares-dm-noreply@google.com
+- **SDR channel:** #piq-int-connected-and-protected
+- **Stripe:** https://dashboard.stripe.com/customers/cus_VX6k3gTYL9Z33X
+- **Drive folder:** https://drive.google.com/drive/u/0/folders/1b8mXsAyow5d6lnE2rJveLvmkEL9ZtqBZ
 
-**Handover note:** Healthy, but the relationship had a scare: Myrna Fletchall sent 'Serious Concerns Regarding PersistIQ Performance' on Oct 28 and a call was set with Mireya. Resolved into Power Hour scheduling in Nov/Dec. Watch the volume narrative — the complaint was about week-7 send volume.
+**Handover note:** Billed $1,000/mo but not operational — onboarding never completed. The weekly numbers on the sheet for this account cannot be real. Fix before the client notices, and do not present performance data to them.
 
-**Client mood from the thread history:** at risk (signals: escalate, refund) — 24 messages read
+**Client mood from the thread history:** at risk (signals: dispute, refund) — 12 messages read
 
-**Email threads: 6 threads, 24 messages — full text in the zip**
+**Email threads: 4 threads, 12 messages — full text in the zip**
 
-- preparation for Power Hour
-- Power Hour Scheduling
+- Proposed Messaging for your campaign
+- Follow up items
+- Lead List for your campaign
+- Formal Demand for US$1,500 Refund - Charge on 24 October 2026
+
+## CX Bridge by Aetherix Systems
+
+- **Status:** Paid — transfers — paid 2026-11-17 (just before the 18 Nov payroll cut)
+- **MRR:** $1,000  |  last paid: 2026-11-17  |  next charge: 2026-12-17
+- **What they do (from the worksheet):** CX Bridge is an AI receptionist and hybrid AI + human contact-centre platform. It answers every call on the first ring, 24/7, books appointments straight into the client's calendar or practice-management system, qualifies leads with custom questions, answers FAQs from the client's own knowledge base, and transfers complex or urgent calls to the client's team with a full summary so the caller never
+- **Audience:** Primary (small, phone-dependent businesses): • Dental practices • Law firms • Medical practices and clinics • Real estate agencies and brokerages • Home services (HVAC, plumbing, electrical, auto repair) • Property management • Insurance agencies Secondary (
+- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. Owner / Founder / Managing Partner / Practi
+- **Prospects / month:** 1000
+- **SDR on the worksheet:** Anna Dawson
+- **Stripe:** https://dashboard.stripe.com/customers/cus_Ve789wP8xR4Uhh
+
+**Handover note:** Three lists delivered Dec 2, but the source data was broken: 92% of dental and 77% of medical records had no email address. Eduardo never raised the enrichment gap with the client. Raise it — quietly and with a fix, not as an excuse.
+
+**Email threads: 3 threads, 6 messages — full text in the zip**
+
+- Proposed Messaging for your campaign
 - Follow-up items
-- Serious Concerns Regarding PersistIQ Performance
-- Fwd: Follow-Up from Today's Onboarding Call
-- Weekly PersistIQ Report
+- Proposed lead lists for your campaign.
+
+## Summit Pathways
+
+- **Status:** Paid — transfers — paid 2026-11-27
+- **MRR:** $750  |  last paid: 2026-11-27  |  next charge: 2026-12-27
+- **What they do (from the worksheet):** We help students around the globe get into their desired universities so they can have bright futures. My company wants to make sure students receive a good career guidance. [Answer]
+- **Audience:** Universities around the globe including bachelors and masters programmes. Secondary High schools (Idea for the future) 2. How large are the businesses you are looking to target and where are they located? (Eg. As little as 1 person and up to 500 employe
+- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. [Admissions Representative, Influence Purch
+- **Prospects / month:** 1000
+- **SDR on the worksheet:** Aria Niman
+- **Notice to cancel:** 30 days
+- **Term:** 3 months
+- **Main contact:** Haider, me haider@summitpathways.consulting
+- **Also copies:** drive-shares-dm-noreply@google.com
+- **SDR channel:** #sdr-summit-pathways
+- **Stripe:** https://dashboard.stripe.com/customers/cus_VWEFO862M1dOXI
+- **Drive folder:** https://drive.google.com/drive/u/0/folders/1rPi7yQNljeCCfJGtyUPGTioCdKOm0Wku
+- **SOW:** https://drive.google.com/drive/u/0/file/d/1vUjKKKRChknLGEgrsZfad9tzs6o-f6bU/view
+
+**Handover note:** Contact mismatch to fix: sheet holds haider.farooqch@gmail.com but the live PIQ user is aria.niman@summitpathways.pro. Make sure the new AM emails the right person.
+
+**Email threads: 3 threads, 10 messages — full text in the zip**
+
+- Summit Pathways registration details and team meeting this week
+- Re: Summit Pathways – positive replies and registration details
+- Summit Pathways – positive replies and registration details
