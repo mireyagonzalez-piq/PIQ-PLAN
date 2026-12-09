@@ -228,9 +228,7 @@ function bookHTML(){
     <div class="stat"><b>${np.length}</b><span>Not paying</span></div>
   </div>
 
-  <div class="card" style="border-color:#c9d0f8;margin-bottom:16px">
-    <b>Verify the paying clients with each AM →</b> <a href="verify.html">open the per-AM paying lists</a>
-    <div class="tiny" style="margin-top:4px">Every client that paid between 18 Nov and 9 Dec, plus those with a live subscription billing again this month — and the ones Stripe can't confirm, with the reason.</div>
+
   </div>
 
   <h3 class="sect">Download packs — one per new account manager</h3>
@@ -687,6 +685,11 @@ function renderPriv(){
     <h3 class="sect">Balance after Eduardo's 10 transfer accounts</h3>
     <table><thead><tr><th>AM</th><th>Book today</th><th>Receives</th><th>New total</th></tr></thead><tbody>${bal}</tbody></table>
     <div class="tiny" style="margin-top:8px">Paid 18 Nov – 17 Dec, own book + Eduardo's: Estefania $24,020 · Roberto $18,300 · Tania $16,550 · Maria $16,450. Maria and Tania are $100 apart — that is the balance. Estefania's figure includes $6,500 of DLS and DNE arrears catch-up; strip it and she is $17,520, which puts all four inside a $1,900 band. Aimlon bills $1,350 but only $870 counts here — $480 is Wishpond's share on that client, confirmed by Mireya. If other accounts carry the same split, their credited figures in this document are overstated; only Aimlon has been adjusted so far.</div>
+
+    <div class="card" style="border-color:#c9d0f8;margin-bottom:16px">
+      <b>Verify the paying clients with each AM →</b> <a href="verify.html" target="_blank">open the per-AM paying lists</a>
+      <div class="tiny" style="margin-top:4px">Every client who paid between 18 Nov and 9 Dec, the ones still billing this month, past due, lapsed, and the ones Stripe cannot confirm — with the reason for each.</div>
+    </div>
 
     <h3 class="sect">Each AM's book</h3>
     <table><thead><tr><th>AM</th><th>Active MRR</th><th>Book under management</th><th>Sheet rows</th></tr></thead><tbody>${bob}</tbody></table>
