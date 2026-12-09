@@ -2,7 +2,7 @@
 
 Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
 
-**5 accounts · $5,200/mo**
+**5 accounts · $5,450/mo**
 
 ## Ai2000
 
@@ -18,16 +18,13 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 - **Stripe:** https://dashboard.stripe.com/customers/cus_VAy5TfZTTetAlH
 - **Drive folder:** https://drive.google.com/drive/u/0/folders/1_WVpwsIyZXju2hRrrHZcR6oM0mcX9hN0
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** neutral — 12 messages read
 
-- Dec 7 · michael.gottlieb@gcsnet.com · Linked-in profile pick AI2000
-- Nov 30 · michael.gottlieb@gcsnet.com · Meeting- Ai2000
-- Nov 4 · michael.gottlieb@gcsnet.com · Email camp- Update context (Ai2000)
-- Nov 17 · eduardo.carrillo@persistiq.com · Out of the office notification Re: Linked-in profile pick AI2000
-- Oct 21 · michael.gottlieb@gcsnet.com · Accepted: Ai2000 <> PersistIQ sync
-- Oct 21 · michael.gottlieb@gcsnet.com · Re: Ai2000 <> PersistIQ sync
-- Sep 2 · mireya.gonzalez@persistiq.com · Invitation: Kickoff Call for Ai2000 Onboarding Call - PersistIQ @ Thu Sep 3, 2026 1pm - 2pm (CST) (Eduardo Carrillo)
-- Sep 3 · mireya.gonzalez@persistiq.com · Updated invitation: Kickoff Call for Ai2000 Onboarding Call - PersistIQ @ Tue Sep 8, 2026 12pm - 1pm (CST) (Eduardo Carrillo)
+**Email threads: 3 threads, 12 messages — full text in the zip**
+
+- Email camp- Update context (Ai2000)
+- Expanding Our Outreach Strategy: LinkedIn Campaigns
+- Follow-up items
 
 ## Oasis Technology
 
@@ -44,13 +41,42 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** KOC happened Nov 27 with Estefania and Eduardo. Nothing has been delivered since. Whoever takes this owes the client a build plan in the first week.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** positive — 11 messages read
 
-- Dec 7 · eduardo.carrillo@persistiq.com · Proposed Messaging for your campaign
-- Nov 27 · eduardo.carrillo@persistiq.com · Kickoff Call for Onboarding Call for Oasis Technology - PersistIQ
-- Dec 2 · eduardo.carrillo@persistiq.com · Follow-up Items
-- Nov 27 · drive-shares-dm-noreply@google.com · Document shared with you: "oasis-technology-campaign-strategy.md"
-- Nov 25 · estefania.veliz@persistiq.com · Invitation: Kickoff Call for Onboarding Call for Oasis Technology - ... @ Fri Nov 27, 2026 11am - 12pm (CST) (Eduardo Carrillo)
+**Email threads: 5 threads, 11 messages — full text in the zip**
+
+- Proposed Messaging for your campaign
+- Kickoff Call for Onboarding Call for Oasis Technology - PersistIQ
+- Follow-up Items
+- Document shared with you: "oasis-technology-campaign-strategy.md"
+- Invitation: Kickoff Call for Onboarding Call for Oasis Technology - ... @ Fri Nov 27, 2026 11am - 12pm (CST) (Eduardo Carrillo)
+
+## The Debate Network
+
+- **Status:** Paid — transfers — paid 2026-12-04
+- **MRR:** $1,000  |  last paid: 2026-12-04  |  next charge: 2027-01-04
+- **What they do (from the worksheet):** It allows individuals to engage in debates with others in private. The software manages the debate and who speaks when, providing equal uninterrupted time for each side to make their points. It allows for civil discourse without the interruptions and overtalking that many media debates become.
+- **Audience:** education, high school through university, focusing on debate clubs in these areas. There are also national and regional debate groups in the us and canada. Law schools may also be a good source for debate, as well as things like Toastmasters. There are also
+- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: 1. debate instructors and educators high schoo
+- **Prospects / month:** 1000
+- **SDR on the worksheet:** Anna Wilson
+- **Notice to cancel:** 60 days
+- **Term:** 12 months
+- **SDR channel:** #sdr-the-debate-network
+- **Stripe:** https://dashboard.stripe.com/customers/cus_VCRaNSxptOlPvC
+- **Drive folder:** https://drive.google.com/drive/u/0/folders/1TprYEYH3cWoEzbOPBhvKb_nKJ9H_ZSUM
+- **SOW:** https://drive.google.com/drive/u/0/file/d/1DJEpjyavoXRiH2pE529ui9QkHVwBQp6L/view
+
+**Client mood from the thread history:** positive — 19 messages read
+
+**Email threads: 6 threads, 19 messages — full text in the zip**
+
+- Additional channels for your business
+- Fw: Spreadsheet shared with you: "Copy of The Debate Network All schools in Oregon and Nevada Abby E"
+- New lead list
+- List
+- Proposed Messaging for your campaign
+- Follow-up Items
 
 ## PTSB Consulting
 
@@ -71,12 +97,16 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** The one genuinely working account. Open thread: the BioTech 'renewals' angle was pulling negatives; a diagnosis was offered and never closed out. Pick that up.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** positive — 13 messages read
 
-- Oct 6 · drive-shares-dm-noreply@google.com · Document shared with you: "ptsb-consulting-campaign-strategy.md"
-- Oct 20 · sean@ptsbconsulting.com · Automatic reply: Proposed Messaging for your campaign
-- Oct 15 · comments-noreply@docs.google.com · PTSB Consulting -... - Add space
-- Oct 5 · estefania.veliz@persistiq.com · Invitation: Kickoff Call for Sean Pawlowski - PersistIQ @ Tue Oct 6, 2026 11am - 12pm (CST) (Eduardo Carrillo)
+**Email threads: 6 threads, 13 messages — full text in the zip**
+
+- Additional channels for your business
+- Proposed Messaging for your campaign
+- Follow-up items
+- First campaing report.
+- Document shared with you: "ptsb-consulting-campaign-strategy.md"
+- Automatic reply: Proposed Messaging for your campaign
 
 ## Billing Doctor
 
@@ -96,39 +126,13 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** Healthy, but the relationship had a scare: Myrna Fletchall sent 'Serious Concerns Regarding PersistIQ Performance' on Oct 28 and a call was set with Mireya. Resolved into Power Hour scheduling in Nov/Dec. Watch the volume narrative — the complaint was about week-7 send volume.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** at risk (signals: escalate, refund) — 24 messages read
 
-- Nov 30 · eduardo.carrillo@persistiq.com · Power Hour Scheduling
-- Oct 28 · Mfletchall@thebillingdoc.org · Serious Concerns Regarding PersistIQ Performance
-- Oct 28 · mireya.gonzalez@persistiq.com · Accepted: The Billing Doc <> PersistIQ sync @ Wed Oct 28, 2026 4pm - 4:30pm (CST) (Eduardo Carrillo)
-- Oct 13 · Mfletchall@thebillingdoc.org · Eduardo Carrillo and Myrna Fletchall
-- Oct 28 · BFletchall@thebillingdoc.org · Accepted: The Billing Doc <> PersistIQ sync
-- Oct 28 · Mfletchall@thebillingdoc.org · Accepted: The Billing Doc <> PersistIQ sync
-- Aug 6 · BFletchall@thebillingdoc.org · Issues with Calendly
-- Jul 14 · BFletchall@thebillingdoc.org · Eduardo Carrillo and Britton
+**Email threads: 6 threads, 24 messages — full text in the zip**
 
-## Pinnacle Golf Builds
-
-- **Status:** Paid — transfers — paid 2026-11-22; Stripe shows cancelled 2026-12-07 but the money cleared, so it moves
-- **MRR:** $750  |  last paid: 2026-11-22  |  next charge: 2026-12-21
-- **What they do (from the worksheet):** We design, sell, and install permanent custom golf simulator rooms in homes, country clubs, offices, and amenity spaces. The client gets a finished, calibrated, ready to play room rather than a box of equipment and a problem. Our scope covers both sides of the project, which is unusual in this category. On the technology side we are a Foresight Sports dealer: launch monitor, FSX Play softw
-- **Audience:** * Building a simulator to high net worth individuals / we can provide guidance: * Luxury and custom home builders, and residential general contractors * Residential architects, interior designers, and design build firms * Home remodeling and basement
-- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: * Owner, President, Principal, or Managing Par
-- **Prospects / month:** 2000 (NEED TO CHECK
-- **SDR on the worksheet:** Kate Curtis ________________ 1. Cli
-- **Term:** 3 months
-- **Main contact:** kate...@getpinnaclegolfbuildsf.pro kate.curtis@getpinnaclegolfbuildsf.pro
-- **Also copies:** mike@mobilegolfaz.com, comments-noreply@docs.google.com
-- **SDR channel:** #sdr-mobile-golf-_-pinnacle-golf-
-- **Stripe:** https://dashboard.stripe.com/customers/cus_V7KqUBA5Xwftba
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/11TN49lok34AWeKo-Up9AdrC_qgay_oxy
-- **SOW:** https://drive.google.com/drive/u/0/file/d/1a_d4Ba55XrJqWjQe-xNmfLx1YzXIysps/view
-
-**Handover note:** Both rows carry 'move payment and cancel in January'. Treat as one account commercially, two rows on the sheet. Consolidation candidate.
-
-**Recent email threads (Eduardo's mailbox):**
-
-- Oct 12 · kate.curtis@getpinnaclegolfbuildsf.pro · Re: Re: Brandon, the upgrade changing properties right now
-- Oct 16 · mike@mobilegolfaz.com · Accepted: PersistIQ sync @ Tue Oct 20, 2026 2pm - 2:30pm (CST) (eduardo.carrillo@persistiq.com)
-- Sep 16 · comments-noreply@docs.google.com · Mobile Golf Services - Campaign Emails
-- Oct 19 · mireya.gonzalez@persistiq.com · Accepted: PersistIQ sync @ Tue Oct 20, 2026 2pm - 2:30pm (CST) (Eduardo Carrillo)
+- preparation for Power Hour
+- Power Hour Scheduling
+- Follow-up items
+- Serious Concerns Regarding PersistIQ Performance
+- Fwd: Follow-Up from Today's Onboarding Call
+- Weekly PersistIQ Report

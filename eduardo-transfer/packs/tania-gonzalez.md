@@ -2,7 +2,7 @@
 
 Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
 
-**4 accounts · $3,550/mo**
+**3 accounts · $2,800/mo**
 
 ## Onsight Global Solutions
 
@@ -22,16 +22,16 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** Engaged client, flat results. Needs an angle reset, not more volume.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** positive — 17 messages read
 
-- Nov 5 · rachell@onsightglobalsolutions.com · Following Up: New Campaign Launch Status
-- Oct 14 · rachell@onsightglobalsolutions.com · Re: Updated invitation: On-sight Global Solutions <> PersistIQ sync @ Wed Oct 14, 2026 1pm - 1:30pm (CST) (rachell@onsightglobalsolutions.com)
-- Sep 21 · eduardo.carrillo@persistiq.com · Propose Messaging for your campaigns
-- Aug 13 · eduardo.carrillo@persistiq.com · Follow-up items
-- Oct 12 · eduardo.carrillo@persistiq.com · On-sight Global Solutions <> PersistIQ sync
-- Oct 6 · rachell@onsightglobalsolutions.com · Meeting Request: Quick Sync on OSGS updated campaigns
-- Oct 13 · darrell@onsightglobalsolutions.com · Accepted: On-sight Global Solutions <> PersistIQ sync
-- Oct 6 · rachell@onsightglobalsolutions.com · Accepted: On-sight Global Solutions <> PersistIQ sync
+**Email threads: 6 threads, 17 messages — full text in the zip**
+
+- Following Up: New Campaign Launch Status
+- Re: Updated invitation: On-sight Global Solutions <> PersistIQ sync @ Wed Oct 14, 2026 1pm - 1:30pm (CST) (rachell@onsightglobalsolutions.com)
+- Expanding Our Outreach Strategy: LinkedIn Campaigns
+- Propose Messaging for your campaigns
+- Follow-up items
+- On-sight Global Solutions <> PersistIQ sync
 
 ## Connected and Protected
 
@@ -49,13 +49,14 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** Billed $1,000/mo but not operational — onboarding never completed. The weekly numbers on the sheet for this account cannot be real. Fix before the client notices, and do not present performance data to them.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** at risk (signals: dispute, refund) — 12 messages read
 
-- Nov 9 · jfeldmansr@gmail.com · Connected and Protected.docx
-- Nov 6 · jfeldmansr@gmail.com · Assisted Living Property sample and Home healthcare sample lists
-- Nov 4 · drive-shares-dm-noreply@google.com · Document shared with you: "Connected and Protected.docx"
-- Nov 3 · mireya.gonzalez@persistiq.com · Invitation: Kickoff Call for John Feldman/Mickey Gross - PersistIQ @ Wed Nov 4, 2026 3pm - 4pm (CST) (Eduardo Carrillo)
-- Nov 12 · eduardo.carrillo@persistiq.com · Follow up items
+**Email threads: 4 threads, 12 messages — full text in the zip**
+
+- Proposed Messaging for your campaign
+- Follow up items
+- Lead List for your campaign
+- Formal Demand for US$1,500 Refund - Charge on 24 October 2026
 
 ## Jiahua Fluid Equipment
 
@@ -76,38 +77,13 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 
 **Handover note:** Momentum cooled. Fresh angle needed rather than a sixth variation of the same pitch.
 
-**Recent email threads (Eduardo's mailbox):**
+**Client mood from the thread history:** at risk (signals: escalate, refund) — 19 messages read
 
-- Dec 7 · alicedawson@jhfluidhq.pro · Fwd: Hydrotech Industrial Hydraulic Systems and the valve nobody has in stock
-- Oct 6 · eduardo.carrillo@persistiq.com · Follow up items
-- Oct 14 · eduardo.carrillo@persistiq.com · Your campaign is live.
-- Sep 17 · mireya.gonzalez@persistiqmailer.com · Kickoff Call for Chowdhury Nur - PersistIQ
-- Nov 4 · alice.dawson@gojhfluid.pro · Fwd: lead times at Quill Energy
-- Nov 3 · alice@jhfluidhq.pro · Fwd: lead times at DSILVA PVT
-- Oct 15 · contact@jhfluid.com · Re: Re: PT AGAF GLOBAL Kreasindo and the valve has in stock
-- Sep 15 · mireya.gonzalez@persistiq.com · Invitation: Kickoff Call for Chowdhury Nur - PersistIQ @ Thu Sep 17, 2026 5pm - 6pm (CST) (Eduardo Carrillo)
+**Email threads: 6 threads, 19 messages — full text in the zip**
 
-## Mobile Golf Services
-
-- **Status:** Paid — transfers — paid 2026-11-22; Stripe shows cancelled 2026-12-07 but the money cleared, so it moves
-- **MRR:** $750  |  last paid: 2026-11-22  |  next charge: 2026-12-21
-- **What they do (from the worksheet):** We bring a complete, professional grade golf simulator to our client's location and run it as a live experience for their guests. The client picks the date, the venue, and the format. We handle everything else. The equipment is the same technology used by club fitters and touring professionals: Foresight Sports GC3 launch monitors running FSX Play software, projected onto a full size impac
-- **Audience:** HIghest intent * We’re going to elevate your event: Corporate offices running employee, client, and holiday events (technology, finance, insurance, real estate, construction, healthcare, logistics) * Trade show and conference exhibitors looking for
-- **Decision makers:** and/or buying influencers? (HINT: look at the titles of people you’ve been talking to about your company already. Please indicate if they are a “Decision Maker” or if they “Influence Purchases.”) Answer: * Event Manager, Event Coordinator, Director o
-- **Prospects / month:** 2000 (NEED TO CHECK
-- **SDR on the worksheet:** Kate Curtis ________________ 1. Cli
-- **Term:** 3 months
-- **Main contact:** kate...@getpinnaclegolfbuildsf.pro kate.curtis@getpinnaclegolfbuildsf.pro
-- **Also copies:** mike@mobilegolfaz.com, comments-noreply@docs.google.com
-- **SDR channel:** #sdr-mobile-golf-_-pinnacle-golf-
-- **Stripe:** https://dashboard.stripe.com/customers/cus_V7KqUBA5Xwftba
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1a_d4Ba55XrJqWjQe-xNmfLx1YzXIysps
-
-**Handover note:** Same account as Pinnacle Golf Builds. 'Move payment and cancel in January' is the standing client intent.
-
-**Recent email threads (Eduardo's mailbox):**
-
-- Oct 12 · kate.curtis@getpinnaclegolfbuildsf.pro · Re: Re: Brandon, the upgrade changing properties right now
-- Oct 16 · mike@mobilegolfaz.com · Accepted: PersistIQ sync @ Tue Oct 20, 2026 2pm - 2:30pm (CST) (eduardo.carrillo@persistiq.com)
-- Sep 16 · comments-noreply@docs.google.com · Mobile Golf Services - Campaign Emails
-- Oct 19 · mireya.gonzalez@persistiq.com · Accepted: PersistIQ sync @ Tue Oct 20, 2026 2pm - 2:30pm (CST) (Eduardo Carrillo)
+- Fwd: Hydrotech Industrial Hydraulic Systems and the valve nobody has in stock
+- Follow up items
+- Your campaign is live.
+- Kickoff Call for Chowdhury Nur - PersistIQ
+- Fwd: lead times at Quill Energy
+- Fwd: lead times at DSILVA PVT
