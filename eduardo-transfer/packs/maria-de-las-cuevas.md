@@ -2,7 +2,7 @@
 
 Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fireflies, Slack, Eduardo's mailbox
 
-**8 accounts · $8,400/mo**
+**7 accounts · $7,400/mo**
 
 ## Ai2000
 
@@ -136,31 +136,6 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 - First campaing report.
 - Document shared with you: "ptsb-consulting-campaign-strategy.md"
 - Automatic reply: Proposed Messaging for your campaign
-
-## Connected and Protected
-
-- **Status:** Paid — transfers — paid 2026-11-29
-- **MRR:** $1,000  |  last paid: 2026-11-29  |  next charge: 2026-12-29
-- **What they do (from the worksheet):** CE OneSource Warranty is a flexible, standalone homeowner warranty management platform designed specifically for owner/developers, condominium operators, HOAs, and residential communities managing warranty after construction turnover. The platform manages the complete warranty lifecycle—from claim intake and review through contractor coordination, documentation, reporting, verification, and closur
-- **Audience:** * Owner/Developer/Operators (ODOs) of luxury condominiums, * Master-planned communities * Townhomes and for-sale residential developments. We also target condominium associations, HOA-managed communities, and select hospitality/resort ownership groups that manage homeowner or owner warranty obligations. We are not currently targeting conventional apartment communities, stud
-- **Decision makers:** and/or buying influencers? Primary Decision Makers * Chief Operating Officer (COO) * President * Executive Vice President of Operations * Senior Vice President Operations * Chief Executive Officer (smaller organizations) * Owner / Principal * Managin
-- **Prospects / month:** 1500
-- **Term:** 3 months
-- **Main contact:** Remi LeBlanc (via G. drive-shares-dm-noreply@google.com
-- **SDR channel:** #piq-int-connected-and-protected
-- **Stripe:** https://dashboard.stripe.com/customers/cus_VX6k3gTYL9Z33X
-- **Drive folder:** https://drive.google.com/drive/u/0/folders/1b8mXsAyow5d6lnE2rJveLvmkEL9ZtqBZ
-
-**Handover note:** Billed $1,000/mo but not operational — onboarding never completed. The weekly numbers on the sheet for this account cannot be real. Fix before the client notices, and do not present performance data to them.
-
-**Client mood from the thread history:** at risk (signals: dispute, refund) — 12 messages read
-
-**Email threads: 4 threads, 12 messages — full text in the zip**
-
-- Proposed Messaging for your campaign
-- Follow up items
-- Lead List for your campaign
-- Formal Demand for US$1,500 Refund - Charge on 24 October 2026
 
 ## CX Bridge by Aetherix Systems
 
