@@ -1918,7 +1918,7 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
       const amap={};
       const hidden=state.revHidden||{};
       SRC.forEach(r=>{ if(!showGlitch&&r.tag==='glitch')return; if(!showHidden&&hidden[r.email.toLowerCase()])return;
-        if(!showCancelled && r.sub_status==='canceled') return;
+        if(!showCancelled && r.sub_status==='canceled' && !(r.open_inv>0 && !r.disputed)) return;
         const k=effAmLive(r);(amap[k]=amap[k]||[]).push(r);});
       AMORDER.filter(a=>amap[a]&&amap[a].length).forEach(a=>{
         const rs=amap[a];
@@ -1942,7 +1942,8 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
           else if(RETEN.some(x=>r.client.includes(x))) sig='In retention';
           else if(r.tag==='glitch') sig='Self-service';
           else if(!curAm) sig='No AM';
-          const sc=SIGCLS[sig]||'slate';
+          if(r.disputed) sig='Disputed';
+        const sc=SIGCLS[sig]||'slate';
           const tag='<span class="pill" style="background:var(--'+sc+'-dim);color:var(--'+sc+');font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;white-space:nowrap">'+sig+'</span>';
           const link='<a href="https://dashboard.stripe.com/customers/'+r.cus+'" target="_blank" rel="noopener" title="Open in Stripe" style="color:inherit;text-decoration:none;border-bottom:1px dotted var(--muted)"><b>'+r.client+'</b> <span style="font-size:10px;color:var(--brand)">↗</span></a>';
           drh+='<tr><td style="font-size:13px;padding:6px 10px">'+link+'</td><td>'+amSel+'</td>'+
