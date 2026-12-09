@@ -200,9 +200,3 @@ Generated 2026-12-09 · source: Stripe, AM sheet, Drive messaging worksheets, Fi
 - **SOW:** https://drive.google.com/drive/u/0/file/d/1vUjKKKRChknLGEgrsZfad9tzs6o-f6bU/view
 
 **Handover note:** Contact mismatch to fix: sheet holds haider.farooqch@gmail.com but the live PIQ user is aria.niman@summitpathways.pro. Make sure the new AM emails the right person.
-
-**Email threads: 3 threads, 10 messages — full text in the zip**
-
-- Summit Pathways registration details and team meeting this week
-- Re: Summit Pathways – positive replies and registration details
-- Summit Pathways – positive replies and registration details
