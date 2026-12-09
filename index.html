@@ -1906,8 +1906,8 @@ const inp=document.createElement('input');inp.type='date';inp.className='due-inp
     const pill=(t,c)=>'<span class="pill" style="background:var(--'+c+'-dim);color:var(--'+c+');font-size:10px;font-weight:600;padding:2px 8px;border-radius:20px;white-space:nowrap">'+t+'</span>';
     const wb=REV_DATA.workbook.map(r=>'<tr data-rev="'+r.id+'"><td style="font-size:13px"><b>'+r.client+'</b>'+(r.meta?'<div style="font-size:11px;color:var(--muted)">'+r.meta+'</div>':'')+'</td><td style="font-weight:700;white-space:nowrap;color:var(--amber)">'+r.amt+'</td><td style="font-size:12px">'+r.dec+'</td><td style="font-size:11px;color:var(--muted);white-space:nowrap">'+r.when+'</td><td style="width:40px"><input type="checkbox" class="revchk" data-revchk="'+r.id+'"></td></tr>').join('');
     document.getElementById('revWorkbook').innerHTML='<table style="width:100%;border-collapse:collapse"><tr style="font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)"><th style="text-align:left;padding:6px 10px">Item</th><th>Amount</th><th style="text-align:left;padding:6px 10px">Where it stands / next move</th><th>Status</th><th>Done</th></tr>'+wb+'</table>';
-    const AMORDER=['Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service',''];
-    const AMOPTS=['','Estefania','Roberto','Eduardo','María','Tania','Mireya','No AM','Self-service'];
+    const AMORDER=['Estefanía','Roberto','Tania','María','Mireya','Unassigned (ex-Eduardo)','No AM','Self-service',''];
+    const AMOPTS=['','Estefanía','Roberto','Tania','María','Mireya','Unassigned (ex-Eduardo)','No AM','Self-service'];
     const SIGCLS={'Paid':'teal','Overdue':'fire','Payment delayed':'amber','In retention':'violet','Voided':'slate','No AM':'slate','Self-service':'slate'};
     const STOPT=['','Paid','Will pay','Cancelled','We delayed payment','Will cancel','Financial constraints','For collection'];
     const DELAYED=['CinnBar','Mainwall','Coast Canmore','Living Medicine','Segovia','Sacred Travel','Devis'];
