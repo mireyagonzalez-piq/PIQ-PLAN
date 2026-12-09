@@ -198,9 +198,10 @@ function bookHTML(){
   const live=A.filter(x=>LIVE_S[x.actual_status]);
   const paying=live.filter(x=>x.paid_period===true);
   const cancelling=live.filter(x=>x.paid_period!==true && (x.actual_status==='Cancelling'||x.actual_status==='Cancellation scheduled'));
-  const noRec=live.filter(x=>x.paid_period!==true && !cancelling.includes(x) && !x.customer);
-  const due=live.filter(x=>x.paid_period!==true && !cancelling.includes(x) && !noRec.includes(x) && x.next_payment && x.next_payment<='2026-12-17');
-  const notPay=live.filter(x=>!paying.includes(x)&&!cancelling.includes(x)&&!noRec.includes(x)&&!due.includes(x));
+  const noRecBucket=live.filter(x=>x.paid_period!==true && !cancelling.includes(x) && !x.customer);
+  const noRecAll=live.filter(x=>!x.customer);
+  const due=live.filter(x=>x.paid_period!==true && !cancelling.includes(x) && !noRecBucket.includes(x) && x.next_payment && x.next_payment<='2026-12-17');
+  const notPay=live.filter(x=>!paying.includes(x)&&!cancelling.includes(x)&&!noRecBucket.includes(x)&&!due.includes(x));
   const payMrr=paying.reduce((s,x)=>s+(x.mrr||0),0)+due.reduce((s,x)=>s+(x.mrr||0),0);
   const order={Active:0,Retention:1,Cancelling:2,'Cancellation scheduled':3,Onboarding:4,'Onboarding — not built':5,Offboarding:6,Paused:7,Cancelled:8};
   const sorted=[...filtered()].sort((x,y)=>(order[x.actual_status]??9)-(order[y.actual_status]??9)||(y.mrr||0)-(x.mrr||0));
@@ -226,7 +227,7 @@ function bookHTML(){
     <div class="stat amb"><b>${due.length}</b><span>Charging by 17 Dec</span></div>
     <div class="stat warn"><b>${notPay.length}</b><span>Live, no charge due</span></div>
     <div class="stat"><b>${cancelling.length}</b><span>Cancelling</span></div>
-    <div class="stat"><b>${noRec.length}</b><span>No Stripe record</span></div>
+    <div class="stat"><b>${noRecAll.length}</b><span>No Stripe record (of the ${live.length} live)</span></div>
     <div class="stat warn"><b>${A.filter(x=>x.status_mismatch).length}</b><span>Sheet vs evidence mismatch</span></div>
     <div class="stat ok"><b>${money(payMrr)}</b><span>Paying MRR</span></div>
   </div>
