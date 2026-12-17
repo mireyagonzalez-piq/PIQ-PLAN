@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:08:40Z",
+ "generated": "2026-12-17T21:30:21Z",
  "rows": [
   {
    "nov_paid": false,
@@ -18,12 +18,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-23",
    "next_amt": 348,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:07Z"
+   "synced": "2026-12-17T21:24:57Z"
   },
   {
    "nov_paid": false,
@@ -47,12 +49,14 @@
    ],
    "open_inv": 2,
    "owed": 3600,
+   "paid_recent": 0,
+   "wo_recent": 1800,
    "voided_inv": 0,
    "next_date": "2026-12-18",
    "next_amt": 1800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:11Z"
+   "synced": "2026-12-17T21:25:00Z"
   },
   {
    "nov_paid": false,
@@ -71,12 +75,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 2900,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:12Z"
+   "synced": "2026-12-17T21:25:01Z"
   },
   {
    "nov_paid": false,
@@ -100,12 +106,14 @@
    ],
    "open_inv": 3,
    "owed": 3750,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-19",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:16Z"
+   "synced": "2026-12-17T21:25:05Z"
   },
   {
    "nov_paid": false,
@@ -129,12 +137,14 @@
    ],
    "open_inv": 3,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:19Z"
+   "synced": "2026-12-17T21:25:07Z"
   },
   {
    "nov_paid": false,
@@ -153,12 +163,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 2900,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:20Z"
+   "synced": "2026-12-17T21:25:08Z"
   },
   {
    "nov_paid": false,
@@ -182,12 +194,14 @@
    ],
    "open_inv": 3,
    "owed": 2250,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-09",
    "next_amt": 750,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-17T21:03:23Z"
+   "synced": "2026-12-17T21:25:11Z"
   },
   {
    "nov_paid": false,
@@ -210,12 +224,14 @@
    ],
    "open_inv": 3,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-06",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:24Z"
+   "synced": "2026-12-17T21:25:13Z"
   },
   {
    "nov_paid": false,
@@ -234,12 +250,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:25Z"
+   "synced": "2026-12-17T21:25:14Z"
   },
   {
    "nov_paid": false,
@@ -262,12 +280,14 @@
    ],
    "open_inv": 3,
    "owed": 2400,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-06",
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:28Z"
+   "synced": "2026-12-17T21:25:16Z"
   },
   {
    "nov_paid": false,
@@ -286,12 +306,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 1400,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:30Z"
+   "synced": "2026-12-17T21:25:18Z"
   },
   {
    "nov_paid": false,
@@ -314,12 +336,14 @@
    ],
    "open_inv": 3,
    "owed": 1500,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-16",
    "next_amt": 500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:32Z"
+   "synced": "2026-12-17T21:25:20Z"
   },
   {
    "nov_paid": false,
@@ -338,12 +362,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:33Z"
+   "synced": "2026-12-17T21:25:21Z"
   },
   {
    "nov_paid": false,
@@ -362,12 +388,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 898,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:34Z"
+   "synced": "2026-12-17T21:25:22Z"
   },
   {
    "nov_paid": true,
@@ -388,12 +416,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-27",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:36Z"
+   "synced": "2026-12-17T21:25:24Z"
   },
   {
    "nov_paid": true,
@@ -412,12 +442,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:37Z"
+   "synced": "2026-12-17T21:25:25Z"
   },
   {
    "nov_paid": false,
@@ -441,12 +473,14 @@
    ],
    "open_inv": 1,
    "owed": 1500,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 3,
    "next_date": "2027-01-13",
    "next_amt": 1500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:38Z"
+   "synced": "2026-12-17T21:25:26Z"
   },
   {
    "nov_paid": true,
@@ -467,12 +501,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-31",
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:39Z"
+   "synced": "2026-12-17T21:25:27Z"
   },
   {
    "nov_paid": true,
@@ -493,12 +529,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-10",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:40Z"
+   "synced": "2026-12-17T21:25:29Z"
   },
   {
    "nov_paid": true,
@@ -517,12 +555,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 4,
    "next_date": "2027-01-13",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:03:43Z"
+   "synced": "2026-12-17T21:25:31Z"
   },
   {
    "nov_paid": true,
@@ -544,12 +584,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-30",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:44Z"
+   "synced": "2026-12-17T21:25:32Z"
   },
   {
    "nov_paid": true,
@@ -568,12 +610,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-04",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:03:45Z"
+   "synced": "2026-12-17T21:25:33Z"
   },
   {
    "nov_paid": true,
@@ -594,12 +638,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-14",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:46Z"
+   "synced": "2026-12-17T21:25:34Z"
   },
   {
    "nov_paid": true,
@@ -620,12 +666,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-18",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:47Z"
+   "synced": "2026-12-17T21:25:35Z"
   },
   {
    "nov_paid": true,
@@ -646,12 +694,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-31",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:49Z"
+   "synced": "2026-12-17T21:25:36Z"
   },
   {
    "nov_paid": true,
@@ -670,12 +720,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-12",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:50Z"
+   "synced": "2026-12-17T21:25:38Z"
   },
   {
    "nov_paid": true,
@@ -697,12 +749,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-11-27",
    "next_amt": 750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:51Z"
+   "synced": "2026-12-17T21:25:39Z"
   },
   {
    "nov_paid": false,
@@ -721,12 +775,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:52Z"
+   "synced": "2026-12-17T21:25:40Z"
   },
   {
    "nov_paid": false,
@@ -745,12 +801,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:53Z"
+   "synced": "2026-12-17T21:25:41Z"
   },
   {
    "nov_paid": true,
@@ -769,12 +827,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-07",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:54Z"
+   "synced": "2026-12-17T21:25:42Z"
   },
   {
    "nov_paid": false,
@@ -793,12 +853,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-26",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:55Z"
+   "synced": "2026-12-17T21:25:43Z"
   },
   {
    "nov_paid": false,
@@ -817,12 +879,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-01-13",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:56Z"
+   "synced": "2026-12-17T21:25:44Z"
   },
   {
    "nov_paid": false,
@@ -841,12 +905,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-22",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:58Z"
+   "synced": "2026-12-17T21:25:45Z"
   },
   {
    "nov_paid": true,
@@ -865,12 +931,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-09",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:03:59Z"
+   "synced": "2026-12-17T21:25:46Z"
   },
   {
    "nov_paid": true,
@@ -891,12 +959,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-08",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:01Z"
+   "synced": "2026-12-17T21:25:48Z"
   },
   {
    "nov_paid": false,
@@ -915,12 +985,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-08-18",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:02Z"
+   "synced": "2026-12-17T21:25:49Z"
   },
   {
    "nov_paid": true,
@@ -939,12 +1011,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-08",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:03Z"
+   "synced": "2026-12-17T21:25:50Z"
   },
   {
    "nov_paid": false,
@@ -963,12 +1037,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-18",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:04Z"
+   "synced": "2026-12-17T21:25:52Z"
   },
   {
    "nov_paid": true,
@@ -987,12 +1063,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-04",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:06Z"
+   "synced": "2026-12-17T21:25:53Z"
   },
   {
    "nov_paid": true,
@@ -1011,12 +1089,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-13",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:09Z"
+   "synced": "2026-12-17T21:25:56Z"
   },
   {
    "nov_paid": true,
@@ -1035,12 +1115,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-12-06",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:10Z"
+   "synced": "2026-12-17T21:25:57Z"
   },
   {
    "nov_paid": true,
@@ -1059,12 +1141,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-03",
    "next_amt": 75,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:13Z"
+   "synced": "2026-12-17T21:25:59Z"
   },
   {
    "nov_paid": true,
@@ -1083,12 +1167,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-05",
    "next_amt": 75,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:15Z"
+   "synced": "2026-12-17T21:26:01Z"
   },
   {
    "nov_paid": true,
@@ -1109,12 +1195,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-26",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:16Z"
+   "synced": "2026-12-17T21:26:03Z"
   },
   {
    "nov_paid": false,
@@ -1133,12 +1221,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-02-16",
    "next_amt": 708,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:18Z"
+   "synced": "2026-12-17T21:26:04Z"
   },
   {
    "nov_paid": false,
@@ -1157,12 +1247,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-08-31",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:19Z"
+   "synced": "2026-12-17T21:26:05Z"
   },
   {
    "nov_paid": false,
@@ -1181,12 +1273,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-08",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:20Z"
+   "synced": "2026-12-17T21:26:06Z"
   },
   {
    "nov_paid": true,
@@ -1209,12 +1303,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 3,
    "next_date": "2026-11-26",
    "next_amt": 1750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:21Z"
+   "synced": "2026-12-17T21:26:07Z"
   },
   {
    "nov_paid": true,
@@ -1236,12 +1332,14 @@
    ],
    "open_inv": 2,
    "owed": 3000,
+   "paid_recent": 1500,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": "2027-01-15",
    "next_amt": 1500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:24Z"
+   "synced": "2026-12-17T21:26:10Z"
   },
   {
    "nov_paid": false,
@@ -1260,12 +1358,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:26Z"
+   "synced": "2026-12-17T21:26:12Z"
   },
   {
    "nov_paid": true,
@@ -1287,12 +1387,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-28",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:27Z"
+   "synced": "2026-12-17T21:26:13Z"
   },
   {
    "nov_paid": true,
@@ -1313,12 +1415,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:28Z"
+   "synced": "2026-12-17T21:26:14Z"
   },
   {
    "nov_paid": true,
@@ -1339,12 +1443,14 @@
    ],
    "open_inv": 2,
    "owed": 200,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-12",
    "next_amt": 100,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:29Z"
+   "synced": "2026-12-17T21:26:15Z"
   },
   {
    "nov_paid": true,
@@ -1365,12 +1471,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-11-20",
    "next_amt": 3000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:04:31Z"
+   "synced": "2026-12-17T21:26:17Z"
   },
   {
    "nov_paid": true,
@@ -1389,12 +1497,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-08",
    "next_amt": 2750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:32Z"
+   "synced": "2026-12-17T21:26:18Z"
   },
   {
    "nov_paid": true,
@@ -1413,12 +1523,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:33Z"
+   "synced": "2026-12-17T21:26:19Z"
   },
   {
    "nov_paid": true,
@@ -1439,12 +1551,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-27",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:04:35Z"
+   "synced": "2026-12-17T21:26:20Z"
   },
   {
    "nov_paid": true,
@@ -1465,12 +1579,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-25",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:36Z"
+   "synced": "2026-12-17T21:26:21Z"
   },
   {
    "nov_paid": true,
@@ -1491,12 +1607,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-25",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:37Z"
+   "synced": "2026-12-17T21:26:23Z"
   },
   {
    "nov_paid": false,
@@ -1515,12 +1633,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 5,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:39Z"
+   "synced": "2026-12-17T21:26:24Z"
   },
   {
    "nov_paid": false,
@@ -1539,12 +1659,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:40Z"
+   "synced": "2026-12-17T21:26:26Z"
   },
   {
    "nov_paid": true,
@@ -1565,12 +1687,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-26",
    "next_amt": 1350,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:42Z"
+   "synced": "2026-12-17T21:26:28Z"
   },
   {
    "nov_paid": true,
@@ -1589,12 +1713,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:43Z"
+   "synced": "2026-12-17T21:26:29Z"
   },
   {
    "nov_paid": true,
@@ -1613,12 +1739,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-11",
    "next_amt": 1200,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:45Z"
+   "synced": "2026-12-17T21:26:30Z"
   },
   {
    "nov_paid": true,
@@ -1637,12 +1765,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-13",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:47Z"
+   "synced": "2026-12-17T21:26:32Z"
   },
   {
    "nov_paid": true,
@@ -1663,12 +1793,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-11-30",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:49Z"
+   "synced": "2026-12-17T21:26:39Z"
   },
   {
    "nov_paid": true,
@@ -1689,12 +1821,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:50Z"
+   "synced": "2026-12-17T21:26:40Z"
   },
   {
    "nov_paid": true,
@@ -1715,12 +1849,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-26",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:51Z"
+   "synced": "2026-12-17T21:26:41Z"
   },
   {
    "nov_paid": false,
@@ -1739,12 +1875,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-06",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:52Z"
+   "synced": "2026-12-17T21:26:42Z"
   },
   {
    "nov_paid": false,
@@ -1763,12 +1901,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-05-05",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:53Z"
+   "synced": "2026-12-17T21:26:43Z"
   },
   {
    "nov_paid": false,
@@ -1787,12 +1927,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-12",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:54Z"
+   "synced": "2026-12-17T21:26:44Z"
   },
   {
    "nov_paid": false,
@@ -1811,12 +1953,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-07",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:55Z"
+   "synced": "2026-12-17T21:26:45Z"
   },
   {
    "nov_paid": false,
@@ -1835,12 +1979,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-24",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:56Z"
+   "synced": "2026-12-17T21:26:46Z"
   },
   {
    "nov_paid": false,
@@ -1859,12 +2005,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-04",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:57Z"
+   "synced": "2026-12-17T21:26:47Z"
   },
   {
    "nov_paid": false,
@@ -1883,12 +2031,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-27",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:04:58Z"
+   "synced": "2026-12-17T21:26:48Z"
   },
   {
    "nov_paid": true,
@@ -1907,12 +2057,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-12",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:00Z"
+   "synced": "2026-12-17T21:26:50Z"
   },
   {
    "nov_paid": false,
@@ -1931,12 +2083,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-07-12",
    "next_amt": 708,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:01Z"
+   "synced": "2026-12-17T21:26:51Z"
   },
   {
    "nov_paid": false,
@@ -1955,12 +2109,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-08-09",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:02Z"
+   "synced": "2026-12-17T21:26:52Z"
   },
   {
    "nov_paid": false,
@@ -1979,12 +2135,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-07-28",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:03Z"
+   "synced": "2026-12-17T21:26:53Z"
   },
   {
    "nov_paid": false,
@@ -2007,12 +2165,14 @@
    ],
    "open_inv": 3,
    "owed": 4350,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": "2026-11-20",
    "next_amt": 1450,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-17T21:05:04Z"
+   "synced": "2026-12-17T21:26:54Z"
   },
   {
    "nov_paid": false,
@@ -2036,12 +2196,14 @@
    ],
    "open_inv": 3,
    "owed": 3750,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-21",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:07Z"
+   "synced": "2026-12-17T21:26:56Z"
   },
   {
    "nov_paid": false,
@@ -2060,12 +2222,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1250,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:09Z"
+   "synced": "2026-12-17T21:26:58Z"
   },
   {
    "nov_paid": true,
@@ -2086,12 +2250,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:10Z"
+   "synced": "2026-12-17T21:26:59Z"
   },
   {
    "nov_paid": true,
@@ -2110,12 +2276,14 @@
    "unpaid_months": [],
    "open_inv": 7,
    "owed": 700,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 4,
    "next_date": "2026-12-23",
    "next_amt": 100,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:14Z"
+   "synced": "2026-12-17T21:27:03Z"
   },
   {
    "nov_paid": true,
@@ -2136,12 +2304,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-22",
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:15Z"
+   "synced": "2026-12-17T21:27:04Z"
   },
   {
    "nov_paid": false,
@@ -2163,12 +2333,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-18",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:16Z"
+   "synced": "2026-12-17T21:27:05Z"
   },
   {
    "nov_paid": false,
@@ -2190,12 +2362,14 @@
    ],
    "open_inv": 1,
    "owed": 1250,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-30",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:18Z"
+   "synced": "2026-12-17T21:27:07Z"
   },
   {
    "nov_paid": true,
@@ -2214,12 +2388,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:19Z"
+   "synced": "2026-12-17T21:27:08Z"
   },
   {
    "nov_paid": true,
@@ -2240,12 +2416,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-04",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:20Z"
+   "synced": "2026-12-17T21:27:09Z"
   },
   {
    "nov_paid": true,
@@ -2264,12 +2442,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:21Z"
+   "synced": "2026-12-17T21:27:10Z"
   },
   {
    "nov_paid": true,
@@ -2290,12 +2470,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-23",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:23Z"
+   "synced": "2026-12-17T21:27:11Z"
   },
   {
    "nov_paid": true,
@@ -2316,12 +2498,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 3,
    "next_date": "2027-01-13",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:24Z"
+   "synced": "2026-12-17T21:27:13Z"
   },
   {
    "nov_paid": true,
@@ -2342,12 +2526,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-28",
    "next_amt": 850,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:26Z"
+   "synced": "2026-12-17T21:27:14Z"
   },
   {
    "nov_paid": true,
@@ -2368,12 +2554,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:27Z"
+   "synced": "2026-12-17T21:27:15Z"
   },
   {
    "nov_paid": false,
@@ -2392,12 +2580,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:28Z"
+   "synced": "2026-12-17T21:27:16Z"
   },
   {
    "nov_paid": false,
@@ -2416,12 +2606,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-29",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:30Z"
+   "synced": "2026-12-17T21:27:18Z"
   },
   {
    "nov_paid": false,
@@ -2440,12 +2632,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-21",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:31Z"
+   "synced": "2026-12-17T21:27:19Z"
   },
   {
    "nov_paid": false,
@@ -2464,12 +2658,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-07-24",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:32Z"
+   "synced": "2026-12-17T21:27:20Z"
   },
   {
    "nov_paid": false,
@@ -2488,12 +2684,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-04",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:33Z"
+   "synced": "2026-12-17T21:27:21Z"
   },
   {
    "nov_paid": true,
@@ -2514,12 +2712,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-18",
    "next_amt": 120,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:34Z"
+   "synced": "2026-12-17T21:27:22Z"
   },
   {
    "nov_paid": true,
@@ -2540,12 +2740,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:37Z"
+   "synced": "2026-12-17T21:27:25Z"
   },
   {
    "nov_paid": true,
@@ -2564,12 +2766,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 100,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-17",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:05:39Z"
+   "synced": "2026-12-17T21:27:27Z"
   },
   {
    "nov_paid": true,
@@ -2588,12 +2792,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-10",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:41Z"
+   "synced": "2026-12-17T21:27:29Z"
   },
   {
    "nov_paid": false,
@@ -2612,12 +2818,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-08-18",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:42Z"
+   "synced": "2026-12-17T21:27:30Z"
   },
   {
    "nov_paid": true,
@@ -2636,12 +2844,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:44Z"
+   "synced": "2026-12-17T21:27:31Z"
   },
   {
    "nov_paid": true,
@@ -2663,12 +2873,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-15",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:45Z"
+   "synced": "2026-12-17T21:27:32Z"
   },
   {
    "nov_paid": false,
@@ -2692,12 +2904,14 @@
    ],
    "open_inv": 3,
    "owed": 2400,
+   "paid_recent": 0,
+   "wo_recent": 800,
    "voided_inv": 0,
    "next_date": "2027-01-16",
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:47Z"
+   "synced": "2026-12-17T21:27:34Z"
   },
   {
    "nov_paid": true,
@@ -2718,12 +2932,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-06",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:48Z"
+   "synced": "2026-12-17T21:27:35Z"
   },
   {
    "nov_paid": true,
@@ -2744,12 +2960,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-02",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:49Z"
+   "synced": "2026-12-17T21:27:36Z"
   },
   {
    "nov_paid": true,
@@ -2771,12 +2989,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-31",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:05:50Z"
+   "synced": "2026-12-17T21:27:37Z"
   },
   {
    "nov_paid": false,
@@ -2800,12 +3020,14 @@
    ],
    "open_inv": 3,
    "owed": 3750,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-01",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:54Z"
+   "synced": "2026-12-17T21:27:41Z"
   },
   {
    "nov_paid": false,
@@ -2828,12 +3050,14 @@
    ],
    "open_inv": 2,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": "2026-12-21",
    "next_amt": 1500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:56Z"
+   "synced": "2026-12-17T21:27:43Z"
   },
   {
    "nov_paid": false,
@@ -2857,12 +3081,14 @@
    ],
    "open_inv": 3,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 1000,
    "voided_inv": 1,
    "next_date": "2027-01-15",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:05:58Z"
+   "synced": "2026-12-17T21:27:45Z"
   },
   {
    "nov_paid": false,
@@ -2885,12 +3111,14 @@
    ],
    "open_inv": 2,
    "owed": 2700,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-18",
    "next_amt": 1350,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:00Z"
+   "synced": "2026-12-17T21:27:48Z"
   },
   {
    "nov_paid": false,
@@ -2913,12 +3141,14 @@
    ],
    "open_inv": 3,
    "owed": 3750,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-11",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "CAD",
-   "synced": "2026-12-17T21:06:02Z"
+   "synced": "2026-12-17T21:27:49Z"
   },
   {
    "nov_paid": false,
@@ -2941,12 +3171,14 @@
    ],
    "open_inv": 2,
    "owed": 2000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-18",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:04Z"
+   "synced": "2026-12-17T21:27:51Z"
   },
   {
    "nov_paid": false,
@@ -2965,12 +3197,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 2000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:06Z"
+   "synced": "2026-12-17T21:27:53Z"
   },
   {
    "nov_paid": false,
@@ -2989,12 +3223,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:08Z"
+   "synced": "2026-12-17T21:27:54Z"
   },
   {
    "nov_paid": false,
@@ -3013,12 +3249,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 4,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:09Z"
+   "synced": "2026-12-17T21:27:56Z"
   },
   {
    "nov_paid": false,
@@ -3041,12 +3279,14 @@
    ],
    "open_inv": 3,
    "owed": 1500,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-02",
    "next_amt": 500,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:12Z"
+   "synced": "2026-12-17T21:27:58Z"
   },
   {
    "nov_paid": false,
@@ -3065,12 +3305,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:13Z"
+   "synced": "2026-12-17T21:28:00Z"
   },
   {
    "nov_paid": false,
@@ -3089,12 +3331,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:15Z"
+   "synced": "2026-12-17T21:28:02Z"
   },
   {
    "nov_paid": true,
@@ -3113,12 +3357,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:17Z"
+   "synced": "2026-12-17T21:28:03Z"
   },
   {
    "nov_paid": true,
@@ -3140,12 +3386,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-26",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:19Z"
+   "synced": "2026-12-17T21:28:05Z"
   },
   {
    "nov_paid": true,
@@ -3166,12 +3414,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-30",
    "next_amt": 1450,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:20Z"
+   "synced": "2026-12-17T21:28:06Z"
   },
   {
    "nov_paid": true,
@@ -3194,12 +3444,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-30",
    "next_amt": 1250,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:21Z"
+   "synced": "2026-12-17T21:28:07Z"
   },
   {
    "nov_paid": false,
@@ -3221,12 +3473,14 @@
    ],
    "open_inv": 1,
    "owed": 1000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-06",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:22Z"
+   "synced": "2026-12-17T21:28:08Z"
   },
   {
    "nov_paid": true,
@@ -3247,12 +3501,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-29",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:23Z"
+   "synced": "2026-12-17T21:28:09Z"
   },
   {
    "nov_paid": true,
@@ -3273,12 +3529,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:24Z"
+   "synced": "2026-12-17T21:28:11Z"
   },
   {
    "nov_paid": true,
@@ -3299,12 +3557,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-15",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:26Z"
+   "synced": "2026-12-17T21:28:12Z"
   },
   {
    "nov_paid": true,
@@ -3323,12 +3583,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-02",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:27Z"
+   "synced": "2026-12-17T21:28:13Z"
   },
   {
    "nov_paid": false,
@@ -3351,12 +3613,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 3,
    "next_date": "2026-12-30",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:28Z"
+   "synced": "2026-12-17T21:28:14Z"
   },
   {
    "nov_paid": true,
@@ -3377,12 +3641,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-21",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:29Z"
+   "synced": "2026-12-17T21:28:15Z"
   },
   {
    "nov_paid": true,
@@ -3401,12 +3667,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-10",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:30Z"
+   "synced": "2026-12-17T21:28:17Z"
   },
   {
    "nov_paid": true,
@@ -3425,12 +3693,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 750,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-16",
    "next_amt": 750,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:32Z"
+   "synced": "2026-12-17T21:28:18Z"
   },
   {
    "nov_paid": true,
@@ -3451,12 +3721,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-19",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:33Z"
+   "synced": "2026-12-17T21:28:19Z"
   },
   {
    "nov_paid": true,
@@ -3475,12 +3747,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:34Z"
+   "synced": "2026-12-17T21:28:20Z"
   },
   {
    "nov_paid": false,
@@ -3499,12 +3773,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-07-28",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:35Z"
+   "synced": "2026-12-17T21:28:21Z"
   },
   {
    "nov_paid": false,
@@ -3523,12 +3799,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-07-13",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:37Z"
+   "synced": "2026-12-17T21:28:23Z"
   },
   {
    "nov_paid": false,
@@ -3547,12 +3825,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-03-09",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:39Z"
+   "synced": "2026-12-17T21:28:25Z"
   },
   {
    "nov_paid": false,
@@ -3571,12 +3851,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-02-28",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:40Z"
+   "synced": "2026-12-17T21:28:25Z"
   },
   {
    "nov_paid": false,
@@ -3595,12 +3877,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-07-09",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:42Z"
+   "synced": "2026-12-17T21:28:27Z"
   },
   {
    "nov_paid": false,
@@ -3619,12 +3903,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-17",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:43Z"
+   "synced": "2026-12-17T21:28:28Z"
   },
   {
    "nov_paid": false,
@@ -3643,12 +3929,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-16",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:44Z"
+   "synced": "2026-12-17T21:28:29Z"
   },
   {
    "nov_paid": false,
@@ -3667,12 +3955,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-02-21",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:45Z"
+   "synced": "2026-12-17T21:28:30Z"
   },
   {
    "nov_paid": true,
@@ -3691,12 +3981,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-22",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:46Z"
+   "synced": "2026-12-17T21:28:31Z"
   },
   {
    "nov_paid": true,
@@ -3715,12 +4007,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-04",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:47Z"
+   "synced": "2026-12-17T21:28:33Z"
   },
   {
    "nov_paid": true,
@@ -3739,12 +4033,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-14",
    "next_amt": 80,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:51Z"
+   "synced": "2026-12-17T21:28:35Z"
   },
   {
    "nov_paid": true,
@@ -3765,12 +4061,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-19",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:54Z"
+   "synced": "2026-12-17T21:28:38Z"
   },
   {
    "nov_paid": false,
@@ -3789,12 +4087,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-31",
    "next_amt": 288,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:55Z"
+   "synced": "2026-12-17T21:28:39Z"
   },
   {
    "nov_paid": false,
@@ -3813,12 +4113,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 3000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:06:57Z"
+   "synced": "2026-12-17T21:28:41Z"
   },
   {
    "nov_paid": false,
@@ -3842,12 +4144,14 @@
    ],
    "open_inv": 3,
    "owed": 3750,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-09",
    "next_amt": 1250,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:00Z"
+   "synced": "2026-12-17T21:28:44Z"
   },
   {
    "nov_paid": true,
@@ -3870,12 +4174,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 5,
    "next_date": "2026-12-31",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:03Z"
+   "synced": "2026-12-17T21:28:47Z"
   },
   {
    "nov_paid": false,
@@ -3894,12 +4200,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 2900,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:05Z"
+   "synced": "2026-12-17T21:28:49Z"
   },
   {
    "nov_paid": false,
@@ -3918,12 +4226,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 1400,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:08Z"
+   "synced": "2026-12-17T21:28:51Z"
   },
   {
    "nov_paid": false,
@@ -3946,12 +4256,14 @@
    ],
    "open_inv": 2,
    "owed": 2000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 1000,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:10Z"
+   "synced": "2026-12-17T21:28:53Z"
   },
   {
    "nov_paid": false,
@@ -3970,12 +4282,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1000,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:12Z"
+   "synced": "2026-12-17T21:28:55Z"
   },
   {
    "nov_paid": false,
@@ -3994,12 +4308,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1250,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 2,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:14Z"
+   "synced": "2026-12-17T21:28:57Z"
   },
   {
    "nov_paid": false,
@@ -4021,12 +4337,14 @@
    ],
    "open_inv": 1,
    "owed": 800,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 800,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:16Z"
+   "synced": "2026-12-17T21:28:59Z"
   },
   {
    "nov_paid": true,
@@ -4045,12 +4363,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-11-28",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:17Z"
+   "synced": "2026-12-17T21:29:00Z"
   },
   {
    "nov_paid": true,
@@ -4071,12 +4391,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-25",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:18Z"
+   "synced": "2026-12-17T21:29:01Z"
   },
   {
    "nov_paid": true,
@@ -4095,12 +4417,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 1500,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-16",
    "next_amt": 1500,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:20Z"
+   "synced": "2026-12-17T21:29:03Z"
   },
   {
    "nov_paid": false,
@@ -4119,12 +4443,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:21Z"
+   "synced": "2026-12-17T21:29:04Z"
   },
   {
    "nov_paid": true,
@@ -4145,12 +4471,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-31",
    "next_amt": 1200,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:22Z"
+   "synced": "2026-12-17T21:29:06Z"
   },
   {
    "nov_paid": false,
@@ -4169,12 +4497,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-05-25",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:23Z"
+   "synced": "2026-12-17T21:29:07Z"
   },
   {
    "nov_paid": true,
@@ -4195,12 +4525,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-30",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:25Z"
+   "synced": "2026-12-17T21:29:08Z"
   },
   {
    "nov_paid": true,
@@ -4221,12 +4553,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-24",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:26Z"
+   "synced": "2026-12-17T21:29:09Z"
   },
   {
    "nov_paid": true,
@@ -4247,12 +4581,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-15",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:27Z"
+   "synced": "2026-12-17T21:29:11Z"
   },
   {
    "nov_paid": true,
@@ -4273,12 +4609,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2027-01-15",
    "next_amt": 1000,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:07:29Z"
+   "synced": "2026-12-17T21:29:12Z"
   },
   {
    "nov_paid": true,
@@ -4299,12 +4637,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2026-12-19",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:30Z"
+   "synced": "2026-12-17T21:29:13Z"
   },
   {
    "nov_paid": false,
@@ -4327,12 +4667,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 4,
    "next_date": "2027-01-04",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:31Z"
+   "synced": "2026-12-17T21:29:14Z"
   },
   {
    "nov_paid": true,
@@ -4353,12 +4695,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-25",
    "next_amt": 800,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:07:32Z"
+   "synced": "2026-12-17T21:29:16Z"
   },
   {
    "nov_paid": false,
@@ -4377,12 +4721,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-04-10",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:33Z"
+   "synced": "2026-12-17T21:29:17Z"
   },
   {
    "nov_paid": false,
@@ -4401,12 +4747,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-16",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:35Z"
+   "synced": "2026-12-17T21:29:18Z"
   },
   {
    "nov_paid": false,
@@ -4425,12 +4773,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-08-27",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:36Z"
+   "synced": "2026-12-17T21:29:19Z"
   },
   {
    "nov_paid": false,
@@ -4449,12 +4799,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-06-13",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:37Z"
+   "synced": "2026-12-17T21:29:20Z"
   },
   {
    "nov_paid": false,
@@ -4473,12 +4825,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-30",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:38Z"
+   "synced": "2026-12-17T21:29:21Z"
   },
   {
    "nov_paid": false,
@@ -4497,12 +4851,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-16",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:38Z"
+   "synced": "2026-12-17T21:29:22Z"
   },
   {
    "nov_paid": false,
@@ -4521,12 +4877,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-16",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:39Z"
+   "synced": "2026-12-17T21:29:23Z"
   },
   {
    "nov_paid": false,
@@ -4545,12 +4903,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-27",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:40Z"
+   "synced": "2026-12-17T21:29:24Z"
   },
   {
    "nov_paid": true,
@@ -4569,12 +4929,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-15",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:41Z"
+   "synced": "2026-12-17T21:29:25Z"
   },
   {
    "nov_paid": true,
@@ -4593,12 +4955,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-15",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:43Z"
+   "synced": "2026-12-17T21:29:26Z"
   },
   {
    "nov_paid": true,
@@ -4617,12 +4981,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 100,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-16",
    "next_amt": 100,
    "sub_status": "active",
    "currency": "CAD",
-   "synced": "2026-12-17T21:07:46Z"
+   "synced": "2026-12-17T21:29:29Z"
   },
   {
    "nov_paid": true,
@@ -4643,12 +5009,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-30",
    "next_amt": 50,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:47Z"
+   "synced": "2026-12-17T21:29:30Z"
   },
   {
    "nov_paid": true,
@@ -4669,12 +5037,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 1,
    "next_date": "2026-12-30",
    "next_amt": 50,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:48Z"
+   "synced": "2026-12-17T21:29:31Z"
   },
   {
    "nov_paid": true,
@@ -4693,12 +5063,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-11",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:49Z"
+   "synced": "2026-12-17T21:29:32Z"
   },
   {
    "nov_paid": false,
@@ -4717,12 +5089,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-22",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:50Z"
+   "synced": "2026-12-17T21:29:33Z"
   },
   {
    "nov_paid": false,
@@ -4741,12 +5115,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-05-01",
    "next_amt": 0,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:51Z"
+   "synced": "2026-12-17T21:29:34Z"
   },
   {
    "nov_paid": false,
@@ -4765,12 +5141,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1800,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:55Z"
+   "synced": "2026-12-17T21:29:37Z"
   },
   {
    "nov_paid": false,
@@ -4789,12 +5167,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 5,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:07:58Z"
+   "synced": "2026-12-17T21:29:40Z"
   },
   {
    "nov_paid": false,
@@ -4813,12 +5193,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 480,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-11-16",
    "next_amt": 480,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:00Z"
+   "synced": "2026-12-17T21:29:42Z"
   },
   {
    "nov_paid": false,
@@ -4837,12 +5219,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 75,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:03Z"
+   "synced": "2026-12-17T21:29:45Z"
   },
   {
    "nov_paid": false,
@@ -4861,12 +5245,14 @@
    "unpaid_months": [],
    "open_inv": 2,
    "owed": 46,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-03-09",
    "next_amt": 1728,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:07Z"
+   "synced": "2026-12-17T21:29:49Z"
   },
   {
    "nov_paid": true,
@@ -4887,12 +5273,14 @@
    ],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-01-08",
    "next_amt": 59,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:10Z"
+   "synced": "2026-12-17T21:29:52Z"
   },
   {
    "nov_paid": false,
@@ -4911,12 +5299,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-30",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:12Z"
+   "synced": "2026-12-17T21:29:53Z"
   },
   {
    "nov_paid": false,
@@ -4935,12 +5325,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-29",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:13Z"
+   "synced": "2026-12-17T21:29:55Z"
   },
   {
    "nov_paid": false,
@@ -4959,12 +5351,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-28",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:15Z"
+   "synced": "2026-12-17T21:29:56Z"
   },
   {
    "nov_paid": false,
@@ -4983,12 +5377,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-27",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:16Z"
+   "synced": "2026-12-17T21:29:57Z"
   },
   {
    "nov_paid": false,
@@ -5007,12 +5403,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-27",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:18Z"
+   "synced": "2026-12-17T21:29:59Z"
   },
   {
    "nov_paid": false,
@@ -5031,12 +5429,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-20",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:19Z"
+   "synced": "2026-12-17T21:30:00Z"
   },
   {
    "nov_paid": false,
@@ -5055,12 +5455,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-19",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:21Z"
+   "synced": "2026-12-17T21:30:02Z"
   },
   {
    "nov_paid": false,
@@ -5079,12 +5481,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-13",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:22Z"
+   "synced": "2026-12-17T21:30:04Z"
   },
   {
    "nov_paid": false,
@@ -5103,12 +5507,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-13",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:24Z"
+   "synced": "2026-12-17T21:30:06Z"
   },
   {
    "nov_paid": false,
@@ -5127,12 +5533,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-10-13",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:26Z"
+   "synced": "2026-12-17T21:30:07Z"
   },
   {
    "nov_paid": false,
@@ -5151,12 +5559,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-22",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:28Z"
+   "synced": "2026-12-17T21:30:09Z"
   },
   {
    "nov_paid": false,
@@ -5175,12 +5585,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-22",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:30Z"
+   "synced": "2026-12-17T21:30:12Z"
   },
   {
    "nov_paid": false,
@@ -5199,12 +5611,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-21",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:32Z"
+   "synced": "2026-12-17T21:30:14Z"
   },
   {
    "nov_paid": false,
@@ -5223,12 +5637,14 @@
    "unpaid_months": [],
    "open_inv": 0,
    "owed": 0,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-02",
    "next_amt": 1188,
    "sub_status": "active",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:34Z"
+   "synced": "2026-12-17T21:30:16Z"
   },
   {
    "nov_paid": false,
@@ -5247,12 +5663,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": "2027-09-22",
    "next_amt": 1188,
    "sub_status": "past_due",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:37Z"
+   "synced": "2026-12-17T21:30:19Z"
   },
   {
    "nov_paid": false,
@@ -5271,12 +5689,14 @@
    "unpaid_months": [],
    "open_inv": 1,
    "owed": 1188,
+   "paid_recent": 0,
+   "wo_recent": 0,
    "voided_inv": 0,
    "next_date": null,
    "next_amt": 0,
    "sub_status": "canceled",
    "currency": "USD",
-   "synced": "2026-12-17T21:08:40Z"
+   "synced": "2026-12-17T21:30:21Z"
   }
  ]
 }
